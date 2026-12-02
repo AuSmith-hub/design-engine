@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "version": "2",
+  "media": [
+    "ui",
+    "web",
+    "graphic",
+    "ppt"
+  ],
+  "core": {
+    "id": "core",
+    "version": "2",
+    "file": "core.md"
+  },
+  "stages": [
+    {
+      "id": "discovery",
+      "title": "需求探索",
+      "version": "1",
+      "file": "stages/discovery.md",
+      "inputs": [
+        "conversation"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md"
+    },
+    {
+      "id": "evaluation-plan",
+      "title": "任务评估配置",
+      "version": "2",
+      "file": "stages/evaluation-plan.md",
+      "inputs": [
+        "task",
+        "sources"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md",
+      "reviewProfile": true
+    },
+    {
+      "id": "direction",
+      "title": "整体方向",
+      "version": "2",
+      "file": "stages/direction.md",
+      "inputs": [
+        "task",
+        "plan",
+        "content"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md",
+      "reviewProfile": true
+    },
+    {
+      "id": "boundary",
+      "title": "具体内容与使用条件检验",
+      "version": "2",
+      "file": "stages/boundary.md",
+      "inputs": [
+        "task",
+        "plan",
+        "artifact"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md",
+      "reviewProfile": true
+    },
+    {
+      "id": "local-design",
+      "title": "局部设计",
+      "version": "2",
+      "file": "stages/local-design.md",
+      "inputs": [
+        "task",
+        "plan",
+        "artifact",
+        "feedback"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md",
+      "reviewProfile": true
+    },
+    {
+      "id": "visual-review",
+      "title": "视觉评审",
+      "version": "2",
+      "file": "stages/visual-review.md",
+      "inputs": [
+        "task",
+        "plan",
+        "artifact",
+        "renders"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md",
+      "reviewProfile": true
+    },
+    {
+      "id": "feedback",
+      "title": "反馈理解",
+      "version": "1",
+      "file": "stages/feedback.md",
+      "inputs": [
+        "task",
+        "artifact",
+        "feedback"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md"
+    },
+    {
+      "id": "change-plan",
+      "title": "评分驱动修改",
+      "version": "2",
+      "file": "stages/change-plan.md",
+      "inputs": [
+        "task",
+        "plan",
+        "artifact",
+        "evaluations",
+        "feedback"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md",
+      "reviewProfile": true
+    },
+    {
+      "id": "regression",
+      "title": "回归与收敛",
+      "version": "2",
+      "file": "stages/regression.md",
+      "inputs": [
+        "task",
+        "plan",
+        "artifact",
+        "evaluations",
+        "comparison",
+        "feedback"
+      ],
+      "media": [
+        "ui",
+        "web",
+        "graphic",
+        "ppt"
+      ],
+      "output": "结构化提案，详见片段与 docs/contracts.md",
+      "reviewProfile": true
+    }
+  ]
+}

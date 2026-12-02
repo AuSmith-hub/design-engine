@@ -1,0 +1,25 @@
+{
+  "purpose": "原始字节快照；仅供追溯，不作为现行要求入口",
+  "capturedOn": "2026-12-01",
+  "currentDocument": "../../design.md",
+  "files": [
+    {
+      "source": "docs/requirements.md",
+      "snapshot": "requirements.md",
+      "bytes": 6586,
+      "sha256": "d103c1390fcd4ae6c82dd5f93f81fa300562b889458bce7ef2fd014087700c27"
+    },
+    {
+      "source": "docs/authoring-and-export.md",
+      "snapshot": "authoring-and-export.md",
+      "bytes": 5110,
+      "sha256": "d4729b4b27bb2aaf46c9de0dd99f806a934573820e0e4b39f6a70ab73899d2eb"
+    },
+    {
+      "source": "docs/canvas-and-feedback.md",
+      "snapshot": "canvas-and-feedback.md",
+      "bytes": 10889,
+      "sha256": "3b5fa7c31e18a11dd04ee1685cac3c3e44c0841613a777c869c768356ed48318"
+    }
+  ]
+}

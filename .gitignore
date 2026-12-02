@@ -1,0 +1,18 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies and machine output
+node_modules/
+.cache/
+.DS_Store
+Thumbs.db
+*.log
+
+# Publish only the explicitly synthetic workflow example.
+# Product audits, screenshots, databases and binaries remain local.
+artifacts/*
+!artifacts/README.md
+!artifacts/evaluation-loop-fixture/
+preferences/local/

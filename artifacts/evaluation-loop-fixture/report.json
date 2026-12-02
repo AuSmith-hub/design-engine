@@ -1,0 +1,3433 @@
+{
+  "schemaVersion": 1,
+  "experiment": "evaluation-loop-fixture-v1",
+  "scope": "流程规则的合成实验，不含真实渲染、模型调用或用户反馈",
+  "result": "fixture-checks-passed",
+  "notValidated": [
+    "视觉质量或审美提升",
+    "真实模型调用",
+    "可交互画板",
+    "实际导出与可编辑性",
+    "真实人的比较和跨任务偏好"
+  ],
+  "snapshots": [
+    {
+      "label": "A：检查通过，尚未比较",
+      "versionId": "v1",
+      "gate": {
+        "allowed": false,
+        "versionId": "v1",
+        "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+        "checks": [
+          {
+            "checkId": "preview:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-1",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-2",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-3",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-4",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-5",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-6",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-7",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-8",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-9",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-10",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-11",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-12",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-13",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-14",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-15",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-16",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-17",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-18",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-19",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-20",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-21",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-22",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-23",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-24",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": false
+          }
+        ],
+        "blockers": [
+          {
+            "code": "FIXTURE_EVIDENCE",
+            "evidenceIds": [
+              "e-1",
+              "e-2",
+              "e-3",
+              "e-4",
+              "e-5",
+              "e-6",
+              "e-7",
+              "e-8",
+              "e-9",
+              "e-10",
+              "e-11",
+              "e-12",
+              "e-13",
+              "e-14",
+              "e-15",
+              "e-16",
+              "e-17",
+              "e-18",
+              "e-19",
+              "e-20",
+              "e-21",
+              "e-22",
+              "e-23",
+              "e-24"
+            ],
+            "reason": "合成评分不能授权正式交付；真实渲染与模型适配器尚未接入"
+          },
+          {
+            "code": "COMPARISON_MISSING"
+          },
+          {
+            "code": "CONVERGENCE_MISSING"
+          }
+        ]
+      },
+      "lastChange": null
+    },
+    {
+      "label": "B：修改后证据失效",
+      "versionId": "v2",
+      "gate": {
+        "allowed": false,
+        "versionId": "v2",
+        "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+        "checks": [
+          {
+            "checkId": "preview:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-4",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": true
+          },
+          {
+            "checkId": "preview:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 3,
+            "evidenceId": "e-8",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": true
+          },
+          {
+            "checkId": "preview:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-12",
+            "evidenceVersion": "v1",
+            "provenance": "fixture",
+            "reused": true
+          },
+          {
+            "checkId": "final:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          }
+        ],
+        "blockers": [
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:normal:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:normal:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:normal:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:long-title:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:long-title:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:long-title:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:density-extreme:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:density-extreme:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:density-extreme:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:normal:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:normal:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:normal:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:normal:legibility:title-b"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:long-title:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:long-title:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:long-title:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:long-title:legibility:title-b"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:density-extreme:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:density-extreme:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:density-extreme:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:density-extreme:legibility:title-b"
+          },
+          {
+            "code": "FIXTURE_EVIDENCE",
+            "evidenceIds": [
+              "e-4",
+              "e-8",
+              "e-12"
+            ],
+            "reason": "合成评分不能授权正式交付；真实渲染与模型适配器尚未接入"
+          },
+          {
+            "code": "COMPARISON_MISSING"
+          },
+          {
+            "code": "CONVERGENCE_MISSING"
+          }
+        ]
+      },
+      "lastChange": {
+        "id": "change-1",
+        "baseVersion": "v1",
+        "actor": "ai",
+        "changes": [
+          {
+            "objectId": "title-a",
+            "property": "fontSize",
+            "value": 52,
+            "before": 40
+          }
+        ],
+        "rationale": "增加标题识别度，复查整体主次",
+        "targetDimensions": [
+          "legibility"
+        ],
+        "risks": [
+          "hierarchy"
+        ],
+        "feedbackIds": [],
+        "protectedBefore": {},
+        "versionId": "v2",
+        "impactedIds": [
+          "page-a",
+          "title-a",
+          "work"
+        ],
+        "invalidatedCheckIds": [
+          "preview:normal:integrity:work",
+          "preview:normal:hierarchy:work",
+          "preview:normal:legibility:title-a",
+          "preview:long-title:integrity:work",
+          "preview:long-title:hierarchy:work",
+          "preview:long-title:legibility:title-a",
+          "preview:density-extreme:integrity:work",
+          "preview:density-extreme:hierarchy:work",
+          "preview:density-extreme:legibility:title-a",
+          "final:normal:integrity:work",
+          "final:normal:hierarchy:work",
+          "final:normal:legibility:title-a",
+          "final:normal:legibility:title-b",
+          "final:long-title:integrity:work",
+          "final:long-title:hierarchy:work",
+          "final:long-title:legibility:title-a",
+          "final:long-title:legibility:title-b",
+          "final:density-extreme:integrity:work",
+          "final:density-extreme:hierarchy:work",
+          "final:density-extreme:legibility:title-a",
+          "final:density-extreme:legibility:title-b"
+        ]
+      }
+    },
+    {
+      "label": "B：总分上涨，整体主次失败",
+      "versionId": "v2",
+      "gate": {
+        "allowed": false,
+        "versionId": "v2",
+        "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+        "checks": [
+          {
+            "checkId": "preview:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-25",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "fail",
+            "score": 2,
+            "evidenceId": "e-26",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-27",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-28",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-29",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "fail",
+            "score": 2,
+            "evidenceId": "e-30",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-31",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-32",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-33",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-34",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-35",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-36",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-37",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "fail",
+            "score": 2,
+            "evidenceId": "e-38",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-39",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-40",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-41",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "fail",
+            "score": 2,
+            "evidenceId": "e-42",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-43",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-44",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-45",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-46",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-47",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-48",
+            "evidenceVersion": "v2",
+            "provenance": "fixture",
+            "reused": false
+          }
+        ],
+        "blockers": [
+          {
+            "code": "CHECK_FAILED",
+            "checkId": "preview:normal:hierarchy:work"
+          },
+          {
+            "code": "CHECK_FAILED",
+            "checkId": "preview:long-title:hierarchy:work"
+          },
+          {
+            "code": "CHECK_FAILED",
+            "checkId": "final:normal:hierarchy:work"
+          },
+          {
+            "code": "CHECK_FAILED",
+            "checkId": "final:long-title:hierarchy:work"
+          },
+          {
+            "code": "FIXTURE_EVIDENCE",
+            "evidenceIds": [
+              "e-25",
+              "e-26",
+              "e-27",
+              "e-28",
+              "e-29",
+              "e-30",
+              "e-31",
+              "e-32",
+              "e-33",
+              "e-34",
+              "e-35",
+              "e-36",
+              "e-37",
+              "e-38",
+              "e-39",
+              "e-40",
+              "e-41",
+              "e-42",
+              "e-43",
+              "e-44",
+              "e-45",
+              "e-46",
+              "e-47",
+              "e-48"
+            ],
+            "reason": "合成评分不能授权正式交付；真实渲染与模型适配器尚未接入"
+          },
+          {
+            "code": "COMPARISON_MISSING"
+          },
+          {
+            "code": "CONVERGENCE_MISSING"
+          }
+        ]
+      },
+      "lastChange": {
+        "id": "change-1",
+        "baseVersion": "v1",
+        "actor": "ai",
+        "changes": [
+          {
+            "objectId": "title-a",
+            "property": "fontSize",
+            "value": 52,
+            "before": 40
+          }
+        ],
+        "rationale": "增加标题识别度，复查整体主次",
+        "targetDimensions": [
+          "legibility"
+        ],
+        "risks": [
+          "hierarchy"
+        ],
+        "feedbackIds": [],
+        "protectedBefore": {},
+        "versionId": "v2",
+        "impactedIds": [
+          "page-a",
+          "title-a",
+          "work"
+        ],
+        "invalidatedCheckIds": [
+          "preview:normal:integrity:work",
+          "preview:normal:hierarchy:work",
+          "preview:normal:legibility:title-a",
+          "preview:long-title:integrity:work",
+          "preview:long-title:hierarchy:work",
+          "preview:long-title:legibility:title-a",
+          "preview:density-extreme:integrity:work",
+          "preview:density-extreme:hierarchy:work",
+          "preview:density-extreme:legibility:title-a",
+          "final:normal:integrity:work",
+          "final:normal:hierarchy:work",
+          "final:normal:legibility:title-a",
+          "final:normal:legibility:title-b",
+          "final:long-title:integrity:work",
+          "final:long-title:hierarchy:work",
+          "final:long-title:legibility:title-a",
+          "final:long-title:legibility:title-b",
+          "final:density-extreme:integrity:work",
+          "final:density-extreme:hierarchy:work",
+          "final:density-extreme:legibility:title-a",
+          "final:density-extreme:legibility:title-b"
+        ]
+      }
+    },
+    {
+      "label": "D：保留人工修改并执行局部优化，等待回归",
+      "versionId": "v5",
+      "gate": {
+        "allowed": false,
+        "versionId": "v5",
+        "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+        "checks": [
+          {
+            "checkId": "preview:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-52",
+            "evidenceVersion": "v3",
+            "provenance": "fixture",
+            "reused": true
+          },
+          {
+            "checkId": "preview:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-56",
+            "evidenceVersion": "v3",
+            "provenance": "fixture",
+            "reused": true
+          },
+          {
+            "checkId": "preview:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-60",
+            "evidenceVersion": "v3",
+            "provenance": "fixture",
+            "reused": true
+          },
+          {
+            "checkId": "final:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "unverified",
+            "score": null,
+            "evidenceId": null,
+            "evidenceVersion": null,
+            "provenance": null,
+            "reused": false
+          }
+        ],
+        "blockers": [
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:normal:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:normal:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:normal:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:long-title:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:long-title:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:long-title:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:density-extreme:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:density-extreme:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "preview:density-extreme:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:normal:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:normal:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:normal:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:normal:legibility:title-b"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:long-title:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:long-title:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:long-title:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:long-title:legibility:title-b"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:density-extreme:integrity:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:density-extreme:hierarchy:work"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:density-extreme:legibility:title-a"
+          },
+          {
+            "code": "CHECK_UNVERIFIED",
+            "checkId": "final:density-extreme:legibility:title-b"
+          },
+          {
+            "code": "FIXTURE_EVIDENCE",
+            "evidenceIds": [
+              "e-52",
+              "e-56",
+              "e-60"
+            ],
+            "reason": "合成评分不能授权正式交付；真实渲染与模型适配器尚未接入"
+          },
+          {
+            "code": "COMPARISON_STALE",
+            "comparisonId": "compare-ac"
+          },
+          {
+            "code": "CONVERGENCE_MISSING"
+          },
+          {
+            "code": "OPEN_FEEDBACK",
+            "feedbackId": "circle-body"
+          }
+        ]
+      },
+      "lastChange": {
+        "id": "change-4",
+        "baseVersion": "v4",
+        "actor": "ai",
+        "changes": [
+          {
+            "objectId": "body-a",
+            "property": "fontSize",
+            "value": 22,
+            "before": 24
+          }
+        ],
+        "rationale": "模拟 AI 读取人工标题处理后优化正文，复查完整内容",
+        "targetDimensions": [
+          "legibility"
+        ],
+        "risks": [
+          "hierarchy"
+        ],
+        "feedbackIds": [
+          "circle-body"
+        ],
+        "protectedBefore": {
+          "[\"title-a\",\"fontSize\"]": {
+            "changeId": "change-3",
+            "value": 32
+          }
+        },
+        "versionId": "v5",
+        "impactedIds": [
+          "body-a",
+          "page-a",
+          "work"
+        ],
+        "invalidatedCheckIds": [
+          "preview:normal:integrity:work",
+          "preview:normal:hierarchy:work",
+          "preview:long-title:integrity:work",
+          "preview:long-title:hierarchy:work",
+          "preview:density-extreme:integrity:work",
+          "preview:density-extreme:hierarchy:work",
+          "final:normal:integrity:work",
+          "final:normal:hierarchy:work",
+          "final:normal:legibility:title-a",
+          "final:normal:legibility:title-b",
+          "final:long-title:integrity:work",
+          "final:long-title:hierarchy:work",
+          "final:long-title:legibility:title-a",
+          "final:long-title:legibility:title-b",
+          "final:density-extreme:integrity:work",
+          "final:density-extreme:hierarchy:work",
+          "final:density-extreme:legibility:title-a",
+          "final:density-extreme:legibility:title-b"
+        ]
+      }
+    },
+    {
+      "label": "D：流程记录齐全，合成证据仍不允许正式交付",
+      "versionId": "v5",
+      "gate": {
+        "allowed": false,
+        "versionId": "v5",
+        "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+        "checks": [
+          {
+            "checkId": "preview:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-73",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-74",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 4,
+            "evidenceId": "e-75",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 4,
+            "evidenceId": "e-76",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-77",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-78",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 4,
+            "evidenceId": "e-79",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "promised",
+            "status": "pass",
+            "score": 4,
+            "evidenceId": "e-80",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-81",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-82",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-83",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "preview:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "preview",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-84",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-85",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "normal",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-86",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 4,
+            "evidenceId": "e-87",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:normal:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "normal",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 4,
+            "evidenceId": "e-88",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-89",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 5,
+            "evidenceId": "e-90",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 4,
+            "evidenceId": "e-91",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:long-title:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "long-title",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "promised",
+            "status": "pass",
+            "score": 4,
+            "evidenceId": "e-92",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:integrity:work",
+            "dimensionId": "integrity",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-93",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:hierarchy:work",
+            "dimensionId": "hierarchy",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "work"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-94",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-a",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-a"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-95",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          },
+          {
+            "checkId": "final:density-extreme:legibility:title-b",
+            "dimensionId": "legibility",
+            "scenarioId": "density-extreme",
+            "targetIds": [
+              "title-b"
+            ],
+            "phase": "final",
+            "scope": "probe",
+            "status": "fail",
+            "score": 1,
+            "evidenceId": "e-96",
+            "evidenceVersion": "v5",
+            "provenance": "fixture",
+            "reused": false
+          }
+        ],
+        "blockers": [
+          {
+            "code": "FIXTURE_EVIDENCE",
+            "evidenceIds": [
+              "e-73",
+              "e-74",
+              "e-75",
+              "e-76",
+              "e-77",
+              "e-78",
+              "e-79",
+              "e-80",
+              "e-81",
+              "e-82",
+              "e-83",
+              "e-84",
+              "e-85",
+              "e-86",
+              "e-87",
+              "e-88",
+              "e-89",
+              "e-90",
+              "e-91",
+              "e-92",
+              "e-93",
+              "e-94",
+              "e-95",
+              "e-96"
+            ],
+            "reason": "合成评分不能授权正式交付；真实渲染与模型适配器尚未接入"
+          },
+          {
+            "code": "FIXTURE_FEEDBACK",
+            "reason": "模拟人的反馈不代表用户确认"
+          }
+        ]
+      },
+      "lastChange": {
+        "id": "change-4",
+        "baseVersion": "v4",
+        "actor": "ai",
+        "changes": [
+          {
+            "objectId": "body-a",
+            "property": "fontSize",
+            "value": 22,
+            "before": 24
+          }
+        ],
+        "rationale": "模拟 AI 读取人工标题处理后优化正文，复查完整内容",
+        "targetDimensions": [
+          "legibility"
+        ],
+        "risks": [
+          "hierarchy"
+        ],
+        "feedbackIds": [
+          "circle-body"
+        ],
+        "protectedBefore": {
+          "[\"title-a\",\"fontSize\"]": {
+            "changeId": "change-3",
+            "value": 32
+          }
+        },
+        "versionId": "v5",
+        "impactedIds": [
+          "body-a",
+          "page-a",
+          "work"
+        ],
+        "invalidatedCheckIds": [
+          "preview:normal:integrity:work",
+          "preview:normal:hierarchy:work",
+          "preview:long-title:integrity:work",
+          "preview:long-title:hierarchy:work",
+          "preview:density-extreme:integrity:work",
+          "preview:density-extreme:hierarchy:work",
+          "final:normal:integrity:work",
+          "final:normal:hierarchy:work",
+          "final:normal:legibility:title-a",
+          "final:normal:legibility:title-b",
+          "final:long-title:integrity:work",
+          "final:long-title:hierarchy:work",
+          "final:long-title:legibility:title-a",
+          "final:long-title:legibility:title-b",
+          "final:density-extreme:integrity:work",
+          "final:density-extreme:hierarchy:work",
+          "final:density-extreme:legibility:title-a",
+          "final:density-extreme:legibility:title-b"
+        ]
+      }
+    }
+  ],
+  "regression": {
+    "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+    "beforeId": "v1",
+    "afterId": "v2",
+    "beforeQuality": {
+      "qualified": true,
+      "failedChecks": [],
+      "unverifiedChecks": [],
+      "weakestChecks": [
+        {
+          "checkId": "preview:normal:integrity:work",
+          "dimensionId": "integrity",
+          "scenarioId": "normal",
+          "targetIds": [
+            "work"
+          ],
+          "score": 3,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.5,
+          "status": "pass"
+        },
+        {
+          "checkId": "preview:normal:hierarchy:work",
+          "dimensionId": "hierarchy",
+          "scenarioId": "normal",
+          "targetIds": [
+            "work"
+          ],
+          "score": 3,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.5,
+          "status": "pass"
+        },
+        {
+          "checkId": "preview:normal:legibility:title-a",
+          "dimensionId": "legibility",
+          "scenarioId": "normal",
+          "targetIds": [
+            "title-a"
+          ],
+          "score": 3,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.5,
+          "status": "pass"
+        },
+        {
+          "checkId": "preview:normal:legibility:title-b",
+          "dimensionId": "legibility",
+          "scenarioId": "normal",
+          "targetIds": [
+            "title-b"
+          ],
+          "score": 3,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.5,
+          "status": "pass"
+        },
+        {
+          "checkId": "preview:long-title:integrity:work",
+          "dimensionId": "integrity",
+          "scenarioId": "long-title",
+          "targetIds": [
+            "work"
+          ],
+          "score": 3,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.5,
+          "status": "pass"
+        },
+        {
+          "checkId": "preview:long-title:hierarchy:work",
+          "dimensionId": "hierarchy",
+          "scenarioId": "long-title",
+          "targetIds": [
+            "work"
+          ],
+          "score": 3,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.5,
+          "status": "pass"
+        },
+        {
+          "checkId": "preview:long-title:legibility:title-a",
+          "dimensionId": "legibility",
+          "scenarioId": "long-title",
+          "targetIds": [
+            "title-a"
+          ],
+          "score": 3,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.5,
+          "status": "pass"
+        },
+        {
+          "checkId": "preview:long-title:legibility:title-b",
+          "dimensionId": "legibility",
+          "scenarioId": "long-title",
+          "targetIds": [
+            "title-b"
+          ],
+          "score": 3,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.5,
+          "status": "pass"
+        }
+      ],
+      "note": "各检查按其量表记录，最弱项用于定位；一致性和总分不代表任务适配或通过"
+    },
+    "afterQuality": {
+      "qualified": false,
+      "failedChecks": [
+        "preview:normal:hierarchy:work",
+        "preview:long-title:hierarchy:work"
+      ],
+      "unverifiedChecks": [],
+      "weakestChecks": [
+        {
+          "checkId": "preview:normal:hierarchy:work",
+          "dimensionId": "hierarchy",
+          "scenarioId": "normal",
+          "targetIds": [
+            "work"
+          ],
+          "score": 2,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.25,
+          "status": "fail"
+        },
+        {
+          "checkId": "preview:long-title:hierarchy:work",
+          "dimensionId": "hierarchy",
+          "scenarioId": "long-title",
+          "targetIds": [
+            "work"
+          ],
+          "score": 2,
+          "min": 1,
+          "max": 5,
+          "normalized": 0.25,
+          "status": "fail"
+        }
+      ],
+      "note": "各检查按其量表记录，最弱项用于定位；一致性和总分不代表任务适配或通过"
+    },
+    "beforeWeighted": 50,
+    "afterWeighted": 70,
+    "warning": "归一化加权值仅用于观察，不能替代逐项门槛、人的比较或证明审美改善",
+    "deltas": [
+      {
+        "checkId": "preview:normal:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "scope": "promised",
+        "before": 3,
+        "after": 5,
+        "beforeStatus": "pass",
+        "afterStatus": "pass",
+        "delta": 2,
+        "outcome": "improved",
+        "beforeEvidence": "e-1",
+        "afterEvidence": "e-25"
+      },
+      {
+        "checkId": "preview:normal:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "scope": "promised",
+        "before": 3,
+        "after": 2,
+        "beforeStatus": "pass",
+        "afterStatus": "fail",
+        "delta": -1,
+        "outcome": "regressed",
+        "beforeEvidence": "e-2",
+        "afterEvidence": "e-26"
+      },
+      {
+        "checkId": "preview:normal:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-a"
+        ],
+        "scope": "promised",
+        "before": 3,
+        "after": 5,
+        "beforeStatus": "pass",
+        "afterStatus": "pass",
+        "delta": 2,
+        "outcome": "improved",
+        "beforeEvidence": "e-3",
+        "afterEvidence": "e-27"
+      },
+      {
+        "checkId": "preview:normal:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-b"
+        ],
+        "scope": "promised",
+        "before": 3,
+        "after": 5,
+        "beforeStatus": "pass",
+        "afterStatus": "pass",
+        "delta": 2,
+        "outcome": "improved",
+        "beforeEvidence": "e-4",
+        "afterEvidence": "e-28"
+      },
+      {
+        "checkId": "preview:long-title:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "scope": "promised",
+        "before": 3,
+        "after": 5,
+        "beforeStatus": "pass",
+        "afterStatus": "pass",
+        "delta": 2,
+        "outcome": "improved",
+        "beforeEvidence": "e-5",
+        "afterEvidence": "e-29"
+      },
+      {
+        "checkId": "preview:long-title:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "scope": "promised",
+        "before": 3,
+        "after": 2,
+        "beforeStatus": "pass",
+        "afterStatus": "fail",
+        "delta": -1,
+        "outcome": "regressed",
+        "beforeEvidence": "e-6",
+        "afterEvidence": "e-30"
+      },
+      {
+        "checkId": "preview:long-title:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-a"
+        ],
+        "scope": "promised",
+        "before": 3,
+        "after": 5,
+        "beforeStatus": "pass",
+        "afterStatus": "pass",
+        "delta": 2,
+        "outcome": "improved",
+        "beforeEvidence": "e-7",
+        "afterEvidence": "e-31"
+      },
+      {
+        "checkId": "preview:long-title:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-b"
+        ],
+        "scope": "promised",
+        "before": 3,
+        "after": 5,
+        "beforeStatus": "pass",
+        "afterStatus": "pass",
+        "delta": 2,
+        "outcome": "improved",
+        "beforeEvidence": "e-8",
+        "afterEvidence": "e-32"
+      },
+      {
+        "checkId": "preview:density-extreme:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "scope": "probe",
+        "before": 1,
+        "after": 1,
+        "beforeStatus": "fail",
+        "afterStatus": "fail",
+        "delta": 0,
+        "outcome": "retained",
+        "beforeEvidence": "e-9",
+        "afterEvidence": "e-33"
+      },
+      {
+        "checkId": "preview:density-extreme:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "scope": "probe",
+        "before": 1,
+        "after": 1,
+        "beforeStatus": "fail",
+        "afterStatus": "fail",
+        "delta": 0,
+        "outcome": "retained",
+        "beforeEvidence": "e-10",
+        "afterEvidence": "e-34"
+      },
+      {
+        "checkId": "preview:density-extreme:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-a"
+        ],
+        "scope": "probe",
+        "before": 1,
+        "after": 1,
+        "beforeStatus": "fail",
+        "afterStatus": "fail",
+        "delta": 0,
+        "outcome": "retained",
+        "beforeEvidence": "e-11",
+        "afterEvidence": "e-35"
+      },
+      {
+        "checkId": "preview:density-extreme:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-b"
+        ],
+        "scope": "probe",
+        "before": 1,
+        "after": 1,
+        "beforeStatus": "fail",
+        "afterStatus": "fail",
+        "delta": 0,
+        "outcome": "retained",
+        "beforeEvidence": "e-12",
+        "afterEvidence": "e-36"
+      }
+    ]
+  },
+  "sharedFontProbe": {
+    "id": "change-1",
+    "baseVersion": "v1",
+    "actor": "ai",
+    "changes": [
+      {
+        "objectId": "font",
+        "property": "family",
+        "value": "serif",
+        "before": "system-ui"
+      }
+    ],
+    "rationale": "增加标题识别度，复查整体主次",
+    "targetDimensions": [
+      "legibility"
+    ],
+    "risks": [
+      "hierarchy"
+    ],
+    "feedbackIds": [],
+    "protectedBefore": {},
+    "versionId": "v2",
+    "impactedIds": [
+      "body-a",
+      "body-b",
+      "font",
+      "page-a",
+      "page-b",
+      "title-a",
+      "title-b",
+      "work"
+    ],
+    "invalidatedCheckIds": [
+      "preview:normal:integrity:work",
+      "preview:normal:hierarchy:work",
+      "preview:normal:legibility:title-a",
+      "preview:normal:legibility:title-b",
+      "preview:long-title:integrity:work",
+      "preview:long-title:hierarchy:work",
+      "preview:long-title:legibility:title-a",
+      "preview:long-title:legibility:title-b",
+      "preview:density-extreme:integrity:work",
+      "preview:density-extreme:hierarchy:work",
+      "preview:density-extreme:legibility:title-a",
+      "preview:density-extreme:legibility:title-b",
+      "final:normal:integrity:work",
+      "final:normal:hierarchy:work",
+      "final:normal:legibility:title-a",
+      "final:normal:legibility:title-b",
+      "final:long-title:integrity:work",
+      "final:long-title:hierarchy:work",
+      "final:long-title:legibility:title-a",
+      "final:long-title:legibility:title-b",
+      "final:density-extreme:integrity:work",
+      "final:density-extreme:hierarchy:work",
+      "final:density-extreme:legibility:title-a",
+      "final:density-extreme:legibility:title-b"
+    ]
+  },
+  "protectedTitleVersion": "v4",
+  "reasoning": {
+    "totalUnits": 24,
+    "policyVersion": "risk-priority-v1",
+    "unit": "relative-review-effort",
+    "note": "实验调度启发式，未校准；不是模型 token、耗时或隐藏思维链计量",
+    "allocations": [
+      {
+        "id": "overall-hierarchy",
+        "level": "whole",
+        "units": 10,
+        "reason": "影响 5，不确定性 3，失败代价 4，分歧 3"
+      },
+      {
+        "id": "long-title",
+        "level": "component",
+        "units": 11,
+        "reason": "影响 4，不确定性 4，失败代价 5，分歧 4"
+      },
+      {
+        "id": "spacing-detail",
+        "level": "detail",
+        "units": 3,
+        "reason": "影响 1，不确定性 1，失败代价 1，分歧 0"
+      }
+    ]
+  },
+  "promptContext": {
+    "stage": "change-plan",
+    "fragments": [
+      {
+        "id": "core",
+        "version": "2"
+      },
+      {
+        "id": "change-plan",
+        "version": "2"
+      },
+      {
+        "id": "review-ui-web",
+        "version": "1"
+      }
+    ],
+    "chars": 35822,
+    "modelCalled": false
+  },
+  "finalGate": {
+    "allowed": false,
+    "versionId": "v5",
+    "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+    "checks": [
+      {
+        "checkId": "preview:normal:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "scope": "promised",
+        "status": "pass",
+        "score": 5,
+        "evidenceId": "e-73",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:normal:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "scope": "promised",
+        "status": "pass",
+        "score": 5,
+        "evidenceId": "e-74",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:normal:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "preview",
+        "scope": "promised",
+        "status": "pass",
+        "score": 4,
+        "evidenceId": "e-75",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:normal:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "preview",
+        "scope": "promised",
+        "status": "pass",
+        "score": 4,
+        "evidenceId": "e-76",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:long-title:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "scope": "promised",
+        "status": "pass",
+        "score": 5,
+        "evidenceId": "e-77",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:long-title:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "scope": "promised",
+        "status": "pass",
+        "score": 5,
+        "evidenceId": "e-78",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:long-title:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "preview",
+        "scope": "promised",
+        "status": "pass",
+        "score": 4,
+        "evidenceId": "e-79",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:long-title:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "preview",
+        "scope": "promised",
+        "status": "pass",
+        "score": 4,
+        "evidenceId": "e-80",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:density-extreme:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "scope": "probe",
+        "status": "fail",
+        "score": 1,
+        "evidenceId": "e-81",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:density-extreme:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "scope": "probe",
+        "status": "fail",
+        "score": 1,
+        "evidenceId": "e-82",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:density-extreme:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "preview",
+        "scope": "probe",
+        "status": "fail",
+        "score": 1,
+        "evidenceId": "e-83",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "preview:density-extreme:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "preview",
+        "scope": "probe",
+        "status": "fail",
+        "score": 1,
+        "evidenceId": "e-84",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:normal:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "scope": "promised",
+        "status": "pass",
+        "score": 5,
+        "evidenceId": "e-85",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:normal:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "scope": "promised",
+        "status": "pass",
+        "score": 5,
+        "evidenceId": "e-86",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:normal:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "final",
+        "scope": "promised",
+        "status": "pass",
+        "score": 4,
+        "evidenceId": "e-87",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:normal:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "final",
+        "scope": "promised",
+        "status": "pass",
+        "score": 4,
+        "evidenceId": "e-88",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:long-title:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "scope": "promised",
+        "status": "pass",
+        "score": 5,
+        "evidenceId": "e-89",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:long-title:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "scope": "promised",
+        "status": "pass",
+        "score": 5,
+        "evidenceId": "e-90",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:long-title:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "final",
+        "scope": "promised",
+        "status": "pass",
+        "score": 4,
+        "evidenceId": "e-91",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:long-title:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "final",
+        "scope": "promised",
+        "status": "pass",
+        "score": 4,
+        "evidenceId": "e-92",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:density-extreme:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "scope": "probe",
+        "status": "fail",
+        "score": 1,
+        "evidenceId": "e-93",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:density-extreme:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "scope": "probe",
+        "status": "fail",
+        "score": 1,
+        "evidenceId": "e-94",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:density-extreme:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "final",
+        "scope": "probe",
+        "status": "fail",
+        "score": 1,
+        "evidenceId": "e-95",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      },
+      {
+        "checkId": "final:density-extreme:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "final",
+        "scope": "probe",
+        "status": "fail",
+        "score": 1,
+        "evidenceId": "e-96",
+        "evidenceVersion": "v5",
+        "provenance": "fixture",
+        "reused": false
+      }
+    ],
+    "blockers": [
+      {
+        "code": "FIXTURE_EVIDENCE",
+        "evidenceIds": [
+          "e-73",
+          "e-74",
+          "e-75",
+          "e-76",
+          "e-77",
+          "e-78",
+          "e-79",
+          "e-80",
+          "e-81",
+          "e-82",
+          "e-83",
+          "e-84",
+          "e-85",
+          "e-86",
+          "e-87",
+          "e-88",
+          "e-89",
+          "e-90",
+          "e-91",
+          "e-92",
+          "e-93",
+          "e-94",
+          "e-95",
+          "e-96"
+        ],
+        "reason": "合成评分不能授权正式交付；真实渲染与模型适配器尚未接入"
+      },
+      {
+        "code": "FIXTURE_FEEDBACK",
+        "reason": "模拟人的反馈不代表用户确认"
+      }
+    ]
+  }
+}

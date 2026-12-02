@@ -1,0 +1,5193 @@
+{
+  "schemaVersion": 1,
+  "task": {
+    "id": "two-page-engine-fixture",
+    "purpose": "验证评估、修改与回归规则",
+    "audience": "开发者",
+    "medium": "web",
+    "finalFormat": "design-json",
+    "requirements": [
+      {
+        "id": "message",
+        "text": "保留结论和依据",
+        "status": "confirmed",
+        "origin": "engineering-fixture"
+      }
+    ],
+    "unknowns": [
+      "真实任务媒介、视觉模型与画板实现尚未确定"
+    ],
+    "authorizations": []
+  },
+  "plan": {
+    "id": "two-page-plan",
+    "version": 2,
+    "review": {
+      "profileId": "ui-web",
+      "profileVersion": "1",
+      "coverage": [
+        {
+          "aspectId": "representation-fit",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟视图与表达形式选择；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "element-value",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟元素功能与删除检验；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "redundancy",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟重复与冗余；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "hierarchy",
+          "status": "applicable",
+          "checkIds": [
+            "preview:normal:hierarchy:work",
+            "preview:long-title:hierarchy:work",
+            "preview:density-extreme:hierarchy:work",
+            "final:normal:hierarchy:work",
+            "final:long-title:hierarchy:work",
+            "final:density-extreme:hierarchy:work"
+          ]
+        },
+        {
+          "aspectId": "typography",
+          "status": "applicable",
+          "checkIds": [
+            "preview:normal:legibility:title-a",
+            "preview:normal:legibility:title-b",
+            "preview:long-title:legibility:title-a",
+            "preview:long-title:legibility:title-b",
+            "preview:density-extreme:legibility:title-a",
+            "preview:density-extreme:legibility:title-b",
+            "final:normal:legibility:title-a",
+            "final:normal:legibility:title-b",
+            "final:long-title:legibility:title-a",
+            "final:long-title:legibility:title-b",
+            "final:density-extreme:legibility:title-a",
+            "final:density-extreme:legibility:title-b"
+          ]
+        },
+        {
+          "aspectId": "spacing-alignment",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟间距、对齐与几何细节；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "information-economy",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟信息密度与空间取舍；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "semantic-truth",
+          "status": "applicable",
+          "checkIds": [
+            "preview:normal:integrity:work",
+            "preview:long-title:integrity:work",
+            "preview:density-extreme:integrity:work",
+            "final:normal:integrity:work",
+            "final:long-title:integrity:work",
+            "final:density-extreme:integrity:work"
+          ]
+        },
+        {
+          "aspectId": "consistency",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟语义与样式一致性；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "craft",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟细部完成度与整体回看；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "find-compare",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟查找、扫描、比较与导航组织；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "affordance-feedback",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟操作可发现性与反馈；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "state-distinction",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟状态区分与异常优先级；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "continuity-recovery",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟上下文保持、错误与恢复；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "keyboard-access",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟键盘、焦点与命中；真实设计任务须另建对应检查，不据此作交付判断"
+        },
+        {
+          "aspectId": "responsive-reflow",
+          "status": "not-applicable",
+          "reason": "本例是状态机合成夹具，未渲染或模拟宽度、高度、缩放与布局切换；真实设计任务须另建对应检查，不据此作交付判断"
+        }
+      ],
+      "conditions": [
+        {
+          "conditionId": "content-length",
+          "status": "applicable",
+          "scenarioIds": [
+            "normal",
+            "long-title"
+          ]
+        },
+        {
+          "conditionId": "quantity-distribution",
+          "status": "applicable",
+          "scenarioIds": [
+            "density-extreme"
+          ]
+        },
+        {
+          "conditionId": "absence-exception",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有缺失、空白与异常含义的真实输入或渲染；仅验证长标题和密度的流程记录"
+        },
+        {
+          "conditionId": "identity-mix",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有类型、身份与来源混合的真实输入或渲染；仅验证长标题和密度的流程记录"
+        },
+        {
+          "conditionId": "shared-dependencies",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有共享资源变化与相邻影响的真实输入或渲染；仅验证长标题和密度的流程记录"
+        },
+        {
+          "conditionId": "viewport-input",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有窗口尺寸与输入方式的真实输入或渲染；仅验证长标题和密度的流程记录"
+        },
+        {
+          "conditionId": "transition-failure",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有操作中的失败与恢复的真实输入或渲染；仅验证长标题和密度的流程记录"
+        },
+        {
+          "conditionId": "temporal-data",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有时间与更新的真实输入或渲染；仅验证长标题和密度的流程记录"
+        },
+        {
+          "conditionId": "navigation-return",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有跳转与返回的真实输入或渲染；仅验证长标题和密度的流程记录"
+        },
+        {
+          "conditionId": "state-combination",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有具体高风险组合的真实输入或渲染；仅验证长标题和密度的流程记录"
+        },
+        {
+          "conditionId": "system-preferences",
+          "status": "not-applicable",
+          "reason": "本合成夹具没有系统显示与运动设置的真实输入或渲染；仅验证长标题和密度的流程记录"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "id": "fixture-rubric",
+        "type": "engineering-fixture",
+        "version": "1",
+        "reference": "tests/fixtures/two-page.mjs"
+      }
+    ],
+    "dimensions": [
+      {
+        "id": "integrity",
+        "label": "信息完整",
+        "weight": 0.3,
+        "min": 1,
+        "max": 5,
+        "threshold": 3,
+        "sourceId": "fixture-rubric",
+        "anchors": [
+          {
+            "score": 1,
+            "observation": "关键内容缺失或主次无法辨认"
+          },
+          {
+            "score": 3,
+            "observation": "目标对象可辨认，必要信息保留"
+          },
+          {
+            "score": 5,
+            "observation": "清楚支持本例的阅读目标，仍需真实校准"
+          }
+        ]
+      },
+      {
+        "id": "hierarchy",
+        "label": "整体主次",
+        "weight": 0.4,
+        "min": 1,
+        "max": 5,
+        "threshold": 3,
+        "sourceId": "fixture-rubric",
+        "anchors": [
+          {
+            "score": 1,
+            "observation": "关键内容缺失或主次无法辨认"
+          },
+          {
+            "score": 3,
+            "observation": "目标对象可辨认，必要信息保留"
+          },
+          {
+            "score": 5,
+            "observation": "清楚支持本例的阅读目标，仍需真实校准"
+          }
+        ]
+      },
+      {
+        "id": "legibility",
+        "label": "文字可读",
+        "weight": 0.3,
+        "min": 1,
+        "max": 5,
+        "threshold": 3,
+        "sourceId": "fixture-rubric",
+        "anchors": [
+          {
+            "score": 1,
+            "observation": "关键内容缺失或主次无法辨认"
+          },
+          {
+            "score": 3,
+            "observation": "目标对象可辨认，必要信息保留"
+          },
+          {
+            "score": 5,
+            "observation": "清楚支持本例的阅读目标，仍需真实校准"
+          }
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "normal",
+        "kind": "baseline",
+        "scope": "promised",
+        "question": "正常内容是否成立",
+        "conditions": {
+          "titleLength": 12
+        }
+      },
+      {
+        "id": "long-title",
+        "kind": "boundary",
+        "scope": "promised",
+        "question": "长标题是否遮挡正文",
+        "conditions": {
+          "titleLength": 48
+        }
+      },
+      {
+        "id": "density-extreme",
+        "kind": "extreme",
+        "scope": "probe",
+        "question": "信息密度何时失效",
+        "conditions": {
+          "contentMultiplier": 3
+        }
+      }
+    ],
+    "checks": [
+      {
+        "id": "preview:normal:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "method": "content",
+        "requirementIds": [
+          "message"
+        ],
+        "criterion": {
+          "aspectId": "semantic-truth",
+          "question": "合成夹具在normal条件下验证信息完整检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:normal:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "hierarchy",
+          "question": "合成夹具在normal条件下验证整体主次检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:normal:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在normal条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-a对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:normal:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在normal条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-b对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:long-title:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "method": "content",
+        "requirementIds": [
+          "message"
+        ],
+        "criterion": {
+          "aspectId": "semantic-truth",
+          "question": "合成夹具在long-title条件下验证信息完整检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:long-title:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "hierarchy",
+          "question": "合成夹具在long-title条件下验证整体主次检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:long-title:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在long-title条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-a对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:long-title:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在long-title条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-b对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:density-extreme:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "method": "content",
+        "requirementIds": [
+          "message"
+        ],
+        "criterion": {
+          "aspectId": "semantic-truth",
+          "question": "合成夹具在density-extreme条件下验证信息完整检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:density-extreme:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "hierarchy",
+          "question": "合成夹具在density-extreme条件下验证整体主次检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:density-extreme:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在density-extreme条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-a对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "preview:density-extreme:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "preview",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在density-extreme条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-b对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:normal:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "method": "content",
+        "requirementIds": [
+          "message"
+        ],
+        "criterion": {
+          "aspectId": "semantic-truth",
+          "question": "合成夹具在normal条件下验证信息完整检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:normal:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "normal",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "hierarchy",
+          "question": "合成夹具在normal条件下验证整体主次检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:normal:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在normal条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-a对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:normal:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "normal",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在normal条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-b对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:long-title:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "method": "content",
+        "requirementIds": [
+          "message"
+        ],
+        "criterion": {
+          "aspectId": "semantic-truth",
+          "question": "合成夹具在long-title条件下验证信息完整检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:long-title:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "hierarchy",
+          "question": "合成夹具在long-title条件下验证整体主次检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:long-title:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在long-title条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-a对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:long-title:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "long-title",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在long-title条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-b对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:density-extreme:integrity:work",
+        "dimensionId": "integrity",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "method": "content",
+        "requirementIds": [
+          "message"
+        ],
+        "criterion": {
+          "aspectId": "semantic-truth",
+          "question": "合成夹具在density-extreme条件下验证信息完整检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:density-extreme:hierarchy:work",
+        "dimensionId": "hierarchy",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "work"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "hierarchy",
+          "question": "合成夹具在density-extreme条件下验证整体主次检查的记录与回归",
+          "inspect": [
+            "work对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:density-extreme:legibility:title-a",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-a"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在density-extreme条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-a对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      },
+      {
+        "id": "final:density-extreme:legibility:title-b",
+        "dimensionId": "legibility",
+        "scenarioId": "density-extreme",
+        "targetIds": [
+          "title-b"
+        ],
+        "phase": "final",
+        "method": "visual",
+        "requirementIds": [],
+        "criterion": {
+          "aspectId": "typography",
+          "question": "合成夹具在density-extreme条件下验证文字可读检查的记录与回归",
+          "inspect": [
+            "title-b对象属性及依赖指纹"
+          ],
+          "expected": "人工合成分值按任务量表保留，检查身份和版本准确",
+          "failure": "记录缺失、失败分被抬高、局部变化后旧证据仍被复用；不作实际视觉判定"
+        }
+      }
+    ],
+    "exclusions": [
+      {
+        "aspect": "交互与真实导出",
+        "reason": "本夹具只验证流程内核，不构成最终设计实验"
+      }
+    ],
+    "exploration": {
+      "question": "局部标题增强是否损害整体主次",
+      "variable": "title-a.fontSize",
+      "invariant": "内容和页面尺寸",
+      "risks": [
+        "正文空间减少",
+        "整体主次退步"
+      ]
+    }
+  },
+  "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+  "currentVersion": "v5",
+  "versions": [
+    {
+      "id": "v1",
+      "parentVersion": null,
+      "digest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "artifact": {
+        "dependencyCompleteness": "known",
+        "nodes": [
+          {
+            "id": "work",
+            "parentId": null,
+            "kind": "work",
+            "props": {
+              "title": "两页关联画面",
+              "format": "design-json"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "font",
+            "parentId": null,
+            "kind": "resource",
+            "props": {
+              "family": "system-ui"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-a",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-b",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "title-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "先验证流程约束",
+              "fontSize": 40
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "局部改善需要整体回归",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "title-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "再接入真实渲染",
+              "fontSize": 40
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "模拟分数不能证明审美提升",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "parentVersion": "v1",
+      "digest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "artifact": {
+        "dependencyCompleteness": "known",
+        "nodes": [
+          {
+            "id": "work",
+            "parentId": null,
+            "kind": "work",
+            "props": {
+              "title": "两页关联画面",
+              "format": "design-json"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "font",
+            "parentId": null,
+            "kind": "resource",
+            "props": {
+              "family": "system-ui"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-a",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-b",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "title-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "先验证流程约束",
+              "fontSize": 52
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "局部改善需要整体回归",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "title-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "再接入真实渲染",
+              "fontSize": 40
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "模拟分数不能证明审美提升",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "parentVersion": "v2",
+      "digest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "artifact": {
+        "dependencyCompleteness": "known",
+        "nodes": [
+          {
+            "id": "work",
+            "parentId": null,
+            "kind": "work",
+            "props": {
+              "title": "两页关联画面",
+              "format": "design-json"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "font",
+            "parentId": null,
+            "kind": "resource",
+            "props": {
+              "family": "system-ui"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-a",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-b",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "title-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "先验证流程约束",
+              "fontSize": 44
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "局部改善需要整体回归",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "title-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "再接入真实渲染",
+              "fontSize": 40
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "模拟分数不能证明审美提升",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "parentVersion": "v3",
+      "digest": "bd5639e151932e65fff2c7462a474ab83d4207ec5ca955f8ffafcbf18cc33169",
+      "artifact": {
+        "dependencyCompleteness": "known",
+        "nodes": [
+          {
+            "id": "work",
+            "parentId": null,
+            "kind": "work",
+            "props": {
+              "title": "两页关联画面",
+              "format": "design-json"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "font",
+            "parentId": null,
+            "kind": "resource",
+            "props": {
+              "family": "system-ui"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-a",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-b",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "title-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "先验证流程约束",
+              "fontSize": 32
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "局部改善需要整体回归",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "title-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "再接入真实渲染",
+              "fontSize": 40
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "模拟分数不能证明审美提升",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "v5",
+      "parentVersion": "v4",
+      "digest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "artifact": {
+        "dependencyCompleteness": "known",
+        "nodes": [
+          {
+            "id": "work",
+            "parentId": null,
+            "kind": "work",
+            "props": {
+              "title": "两页关联画面",
+              "format": "design-json"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "font",
+            "parentId": null,
+            "kind": "resource",
+            "props": {
+              "family": "system-ui"
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-a",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "page-b",
+            "parentId": "work",
+            "kind": "page",
+            "props": {
+              "width": 960,
+              "height": 540
+            },
+            "dependsOn": []
+          },
+          {
+            "id": "title-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "先验证流程约束",
+              "fontSize": 32
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-a",
+            "parentId": "page-a",
+            "kind": "text",
+            "props": {
+              "text": "局部改善需要整体回归",
+              "fontSize": 22
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "title-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "再接入真实渲染",
+              "fontSize": 40
+            },
+            "dependsOn": [
+              "font"
+            ]
+          },
+          {
+            "id": "body-b",
+            "parentId": "page-b",
+            "kind": "text",
+            "props": {
+              "text": "模拟分数不能证明审美提升",
+              "fontSize": 24
+            },
+            "dependsOn": [
+              "font"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "protectedProperties": {
+    "[\"title-a\",\"fontSize\"]": {
+      "changeId": "change-3",
+      "value": 32
+    }
+  },
+  "protectionReleases": [],
+  "changes": [
+    {
+      "id": "change-1",
+      "baseVersion": "v1",
+      "actor": "ai",
+      "changes": [
+        {
+          "objectId": "title-a",
+          "property": "fontSize",
+          "value": 52,
+          "before": 40
+        }
+      ],
+      "rationale": "增加标题识别度，复查整体主次",
+      "targetDimensions": [
+        "legibility"
+      ],
+      "risks": [
+        "hierarchy"
+      ],
+      "feedbackIds": [],
+      "protectedBefore": {},
+      "versionId": "v2",
+      "impactedIds": [
+        "page-a",
+        "title-a",
+        "work"
+      ],
+      "invalidatedCheckIds": [
+        "preview:normal:integrity:work",
+        "preview:normal:hierarchy:work",
+        "preview:normal:legibility:title-a",
+        "preview:long-title:integrity:work",
+        "preview:long-title:hierarchy:work",
+        "preview:long-title:legibility:title-a",
+        "preview:density-extreme:integrity:work",
+        "preview:density-extreme:hierarchy:work",
+        "preview:density-extreme:legibility:title-a",
+        "final:normal:integrity:work",
+        "final:normal:hierarchy:work",
+        "final:normal:legibility:title-a",
+        "final:normal:legibility:title-b",
+        "final:long-title:integrity:work",
+        "final:long-title:hierarchy:work",
+        "final:long-title:legibility:title-a",
+        "final:long-title:legibility:title-b",
+        "final:density-extreme:integrity:work",
+        "final:density-extreme:hierarchy:work",
+        "final:density-extreme:legibility:title-a",
+        "final:density-extreme:legibility:title-b"
+      ]
+    },
+    {
+      "id": "change-2",
+      "baseVersion": "v2",
+      "actor": "ai",
+      "changes": [
+        {
+          "objectId": "title-a",
+          "property": "fontSize",
+          "value": 44,
+          "before": 52
+        }
+      ],
+      "rationale": "增加标题识别度，复查整体主次",
+      "targetDimensions": [
+        "hierarchy"
+      ],
+      "risks": [
+        "legibility"
+      ],
+      "feedbackIds": [],
+      "protectedBefore": {},
+      "versionId": "v3",
+      "impactedIds": [
+        "page-a",
+        "title-a",
+        "work"
+      ],
+      "invalidatedCheckIds": [
+        "preview:normal:integrity:work",
+        "preview:normal:hierarchy:work",
+        "preview:normal:legibility:title-a",
+        "preview:long-title:integrity:work",
+        "preview:long-title:hierarchy:work",
+        "preview:long-title:legibility:title-a",
+        "preview:density-extreme:integrity:work",
+        "preview:density-extreme:hierarchy:work",
+        "preview:density-extreme:legibility:title-a",
+        "final:normal:integrity:work",
+        "final:normal:hierarchy:work",
+        "final:normal:legibility:title-a",
+        "final:normal:legibility:title-b",
+        "final:long-title:integrity:work",
+        "final:long-title:hierarchy:work",
+        "final:long-title:legibility:title-a",
+        "final:long-title:legibility:title-b",
+        "final:density-extreme:integrity:work",
+        "final:density-extreme:hierarchy:work",
+        "final:density-extreme:legibility:title-a",
+        "final:density-extreme:legibility:title-b"
+      ]
+    },
+    {
+      "id": "change-3",
+      "baseVersion": "v3",
+      "actor": "human",
+      "changes": [
+        {
+          "objectId": "title-a",
+          "property": "fontSize",
+          "value": 32,
+          "before": 44
+        }
+      ],
+      "rationale": "模拟人工微调标题",
+      "targetDimensions": [
+        "hierarchy"
+      ],
+      "risks": [
+        "hierarchy"
+      ],
+      "feedbackIds": [],
+      "protectedBefore": {},
+      "versionId": "v4",
+      "impactedIds": [
+        "page-a",
+        "title-a",
+        "work"
+      ],
+      "invalidatedCheckIds": [
+        "preview:normal:integrity:work",
+        "preview:normal:hierarchy:work",
+        "preview:normal:legibility:title-a",
+        "preview:long-title:integrity:work",
+        "preview:long-title:hierarchy:work",
+        "preview:long-title:legibility:title-a",
+        "preview:density-extreme:integrity:work",
+        "preview:density-extreme:hierarchy:work",
+        "preview:density-extreme:legibility:title-a",
+        "final:normal:integrity:work",
+        "final:normal:hierarchy:work",
+        "final:normal:legibility:title-a",
+        "final:normal:legibility:title-b",
+        "final:long-title:integrity:work",
+        "final:long-title:hierarchy:work",
+        "final:long-title:legibility:title-a",
+        "final:long-title:legibility:title-b",
+        "final:density-extreme:integrity:work",
+        "final:density-extreme:hierarchy:work",
+        "final:density-extreme:legibility:title-a",
+        "final:density-extreme:legibility:title-b"
+      ]
+    },
+    {
+      "id": "change-4",
+      "baseVersion": "v4",
+      "actor": "ai",
+      "changes": [
+        {
+          "objectId": "body-a",
+          "property": "fontSize",
+          "value": 22,
+          "before": 24
+        }
+      ],
+      "rationale": "模拟 AI 读取人工标题处理后优化正文，复查完整内容",
+      "targetDimensions": [
+        "legibility"
+      ],
+      "risks": [
+        "hierarchy"
+      ],
+      "feedbackIds": [
+        "circle-body"
+      ],
+      "protectedBefore": {
+        "[\"title-a\",\"fontSize\"]": {
+          "changeId": "change-3",
+          "value": 32
+        }
+      },
+      "versionId": "v5",
+      "impactedIds": [
+        "body-a",
+        "page-a",
+        "work"
+      ],
+      "invalidatedCheckIds": [
+        "preview:normal:integrity:work",
+        "preview:normal:hierarchy:work",
+        "preview:long-title:integrity:work",
+        "preview:long-title:hierarchy:work",
+        "preview:density-extreme:integrity:work",
+        "preview:density-extreme:hierarchy:work",
+        "final:normal:integrity:work",
+        "final:normal:hierarchy:work",
+        "final:normal:legibility:title-a",
+        "final:normal:legibility:title-b",
+        "final:long-title:integrity:work",
+        "final:long-title:hierarchy:work",
+        "final:long-title:legibility:title-a",
+        "final:long-title:legibility:title-b",
+        "final:density-extreme:integrity:work",
+        "final:density-extreme:hierarchy:work",
+        "final:density-extreme:legibility:title-a",
+        "final:density-extreme:legibility:title-b"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-1",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:integrity:work",
+      "score": 3,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "pass"
+    },
+    {
+      "id": "e-2",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:hierarchy:work",
+      "score": 3,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "pass"
+    },
+    {
+      "id": "e-3",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:legibility:title-a",
+      "score": 3,
+      "assessment": {
+        "location": "title-a / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "15a185d977fdde95c423632127a4cb9399b8be44e7c94e375ce8923bf69d9b46",
+      "status": "pass"
+    },
+    {
+      "id": "e-4",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:legibility:title-b",
+      "score": 3,
+      "assessment": {
+        "location": "title-b / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-5",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:integrity:work",
+      "score": 3,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "pass"
+    },
+    {
+      "id": "e-6",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:hierarchy:work",
+      "score": 3,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "pass"
+    },
+    {
+      "id": "e-7",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:legibility:title-a",
+      "score": 3,
+      "assessment": {
+        "location": "title-a / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "15a185d977fdde95c423632127a4cb9399b8be44e7c94e375ce8923bf69d9b46",
+      "status": "pass"
+    },
+    {
+      "id": "e-8",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:legibility:title-b",
+      "score": 3,
+      "assessment": {
+        "location": "title-b / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-9",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:integrity:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "fail"
+    },
+    {
+      "id": "e-10",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:hierarchy:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "fail"
+    },
+    {
+      "id": "e-11",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:legibility:title-a",
+      "score": 1,
+      "assessment": {
+        "location": "title-a / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "15a185d977fdde95c423632127a4cb9399b8be44e7c94e375ce8923bf69d9b46",
+      "status": "fail"
+    },
+    {
+      "id": "e-12",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:legibility:title-b",
+      "score": 1,
+      "assessment": {
+        "location": "title-b / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "fail"
+    },
+    {
+      "id": "e-13",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:integrity:work",
+      "score": 3,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "pass"
+    },
+    {
+      "id": "e-14",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:hierarchy:work",
+      "score": 3,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "pass"
+    },
+    {
+      "id": "e-15",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:legibility:title-a",
+      "score": 3,
+      "assessment": {
+        "location": "title-a / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "15a185d977fdde95c423632127a4cb9399b8be44e7c94e375ce8923bf69d9b46",
+      "status": "pass"
+    },
+    {
+      "id": "e-16",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:legibility:title-b",
+      "score": 3,
+      "assessment": {
+        "location": "title-b / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-17",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:integrity:work",
+      "score": 3,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "pass"
+    },
+    {
+      "id": "e-18",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:hierarchy:work",
+      "score": 3,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "pass"
+    },
+    {
+      "id": "e-19",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:legibility:title-a",
+      "score": 3,
+      "assessment": {
+        "location": "title-a / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "15a185d977fdde95c423632127a4cb9399b8be44e7c94e375ce8923bf69d9b46",
+      "status": "pass"
+    },
+    {
+      "id": "e-20",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:legibility:title-b",
+      "score": 3,
+      "assessment": {
+        "location": "title-b / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值3，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-21",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:integrity:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "fail"
+    },
+    {
+      "id": "e-22",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:hierarchy:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "875973146a3001624f4ead69135f556c78f83a9cddadd88c31ba8a6d18620ef6",
+      "status": "fail"
+    },
+    {
+      "id": "e-23",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:legibility:title-a",
+      "score": 1,
+      "assessment": {
+        "location": "title-a / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "15a185d977fdde95c423632127a4cb9399b8be44e7c94e375ce8923bf69d9b46",
+      "status": "fail"
+    },
+    {
+      "id": "e-24",
+      "versionId": "v1",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:legibility:title-b",
+      "score": 1,
+      "assessment": {
+        "location": "title-b / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "8debf46b6da2569d91ac99788653ac2af70870b9b2d388b6c9df528899378d12",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "fail"
+    },
+    {
+      "id": "e-25",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "pass"
+    },
+    {
+      "id": "e-26",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:hierarchy:work",
+      "score": 2,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值2，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "fail"
+    },
+    {
+      "id": "e-27",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:legibility:title-a",
+      "score": 5,
+      "assessment": {
+        "location": "title-a / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "b7813f01f9298fc1b889c792974ade40b29446a048c64072fa9066fe6b920971",
+      "status": "pass"
+    },
+    {
+      "id": "e-28",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:legibility:title-b",
+      "score": 5,
+      "assessment": {
+        "location": "title-b / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-29",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "pass"
+    },
+    {
+      "id": "e-30",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:hierarchy:work",
+      "score": 2,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值2，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "fail"
+    },
+    {
+      "id": "e-31",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:legibility:title-a",
+      "score": 5,
+      "assessment": {
+        "location": "title-a / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "b7813f01f9298fc1b889c792974ade40b29446a048c64072fa9066fe6b920971",
+      "status": "pass"
+    },
+    {
+      "id": "e-32",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:legibility:title-b",
+      "score": 5,
+      "assessment": {
+        "location": "title-b / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-33",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:integrity:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "fail"
+    },
+    {
+      "id": "e-34",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:hierarchy:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "fail"
+    },
+    {
+      "id": "e-35",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:legibility:title-a",
+      "score": 1,
+      "assessment": {
+        "location": "title-a / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "b7813f01f9298fc1b889c792974ade40b29446a048c64072fa9066fe6b920971",
+      "status": "fail"
+    },
+    {
+      "id": "e-36",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:legibility:title-b",
+      "score": 1,
+      "assessment": {
+        "location": "title-b / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "fail"
+    },
+    {
+      "id": "e-37",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "pass"
+    },
+    {
+      "id": "e-38",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:hierarchy:work",
+      "score": 2,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值2，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "fail"
+    },
+    {
+      "id": "e-39",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:legibility:title-a",
+      "score": 5,
+      "assessment": {
+        "location": "title-a / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "b7813f01f9298fc1b889c792974ade40b29446a048c64072fa9066fe6b920971",
+      "status": "pass"
+    },
+    {
+      "id": "e-40",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:legibility:title-b",
+      "score": 5,
+      "assessment": {
+        "location": "title-b / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-41",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "pass"
+    },
+    {
+      "id": "e-42",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:hierarchy:work",
+      "score": 2,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值2，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "fail"
+    },
+    {
+      "id": "e-43",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:legibility:title-a",
+      "score": 5,
+      "assessment": {
+        "location": "title-a / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "b7813f01f9298fc1b889c792974ade40b29446a048c64072fa9066fe6b920971",
+      "status": "pass"
+    },
+    {
+      "id": "e-44",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:legibility:title-b",
+      "score": 5,
+      "assessment": {
+        "location": "title-b / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-45",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:integrity:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "fail"
+    },
+    {
+      "id": "e-46",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:hierarchy:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "08b4db2db14c04920e0fba0424b72f8099713151adc92b329fa2a20b0251297a",
+      "status": "fail"
+    },
+    {
+      "id": "e-47",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:legibility:title-a",
+      "score": 1,
+      "assessment": {
+        "location": "title-a / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "b7813f01f9298fc1b889c792974ade40b29446a048c64072fa9066fe6b920971",
+      "status": "fail"
+    },
+    {
+      "id": "e-48",
+      "versionId": "v2",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:legibility:title-b",
+      "score": 1,
+      "assessment": {
+        "location": "title-b / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "72fcf06bf8fd2673ca37a36f0c05f6806d28543028dacc83bfc31313948f4c6f",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "fail"
+    },
+    {
+      "id": "e-49",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "pass"
+    },
+    {
+      "id": "e-50",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:hierarchy:work",
+      "score": 4,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "pass"
+    },
+    {
+      "id": "e-51",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:legibility:title-a",
+      "score": 5,
+      "assessment": {
+        "location": "title-a / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "ed7c80323425181052815b3d4009fbed04e7f52761cbea7b63bbeefacb25b61a",
+      "status": "pass"
+    },
+    {
+      "id": "e-52",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:legibility:title-b",
+      "score": 5,
+      "assessment": {
+        "location": "title-b / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-53",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "pass"
+    },
+    {
+      "id": "e-54",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:hierarchy:work",
+      "score": 4,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "pass"
+    },
+    {
+      "id": "e-55",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:legibility:title-a",
+      "score": 5,
+      "assessment": {
+        "location": "title-a / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "ed7c80323425181052815b3d4009fbed04e7f52761cbea7b63bbeefacb25b61a",
+      "status": "pass"
+    },
+    {
+      "id": "e-56",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:legibility:title-b",
+      "score": 5,
+      "assessment": {
+        "location": "title-b / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-57",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:integrity:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "fail"
+    },
+    {
+      "id": "e-58",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:hierarchy:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "fail"
+    },
+    {
+      "id": "e-59",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:legibility:title-a",
+      "score": 1,
+      "assessment": {
+        "location": "title-a / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "ed7c80323425181052815b3d4009fbed04e7f52761cbea7b63bbeefacb25b61a",
+      "status": "fail"
+    },
+    {
+      "id": "e-60",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:legibility:title-b",
+      "score": 1,
+      "assessment": {
+        "location": "title-b / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "fail"
+    },
+    {
+      "id": "e-61",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "pass"
+    },
+    {
+      "id": "e-62",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:hierarchy:work",
+      "score": 4,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "pass"
+    },
+    {
+      "id": "e-63",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:legibility:title-a",
+      "score": 5,
+      "assessment": {
+        "location": "title-a / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "ed7c80323425181052815b3d4009fbed04e7f52761cbea7b63bbeefacb25b61a",
+      "status": "pass"
+    },
+    {
+      "id": "e-64",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:legibility:title-b",
+      "score": 5,
+      "assessment": {
+        "location": "title-b / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-65",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "pass"
+    },
+    {
+      "id": "e-66",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:hierarchy:work",
+      "score": 4,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "pass"
+    },
+    {
+      "id": "e-67",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:legibility:title-a",
+      "score": 5,
+      "assessment": {
+        "location": "title-a / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "ed7c80323425181052815b3d4009fbed04e7f52761cbea7b63bbeefacb25b61a",
+      "status": "pass"
+    },
+    {
+      "id": "e-68",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:legibility:title-b",
+      "score": 5,
+      "assessment": {
+        "location": "title-b / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-69",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:integrity:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "fail"
+    },
+    {
+      "id": "e-70",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:hierarchy:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "a11b9f6773688db56054d1b0adef1e741b64db99543c24c70957aa33ac0ebfba",
+      "status": "fail"
+    },
+    {
+      "id": "e-71",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:legibility:title-a",
+      "score": 1,
+      "assessment": {
+        "location": "title-a / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "ed7c80323425181052815b3d4009fbed04e7f52761cbea7b63bbeefacb25b61a",
+      "status": "fail"
+    },
+    {
+      "id": "e-72",
+      "versionId": "v3",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:legibility:title-b",
+      "score": 1,
+      "assessment": {
+        "location": "title-b / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "781020389c9664232c519c12ccf47d510b82f3f8ee7be3e756775b82ef6902b0",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "fail"
+    },
+    {
+      "id": "e-73",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "pass"
+    },
+    {
+      "id": "e-74",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:hierarchy:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "pass"
+    },
+    {
+      "id": "e-75",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:legibility:title-a",
+      "score": 4,
+      "assessment": {
+        "location": "title-a / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "d84145bb8866fa9a31d50bd497e2d892d97a00990065b9c96272a79a116b9cc7",
+      "status": "pass"
+    },
+    {
+      "id": "e-76",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:normal:legibility:title-b",
+      "score": 4,
+      "assessment": {
+        "location": "title-b / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:normal:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-77",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "pass"
+    },
+    {
+      "id": "e-78",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:hierarchy:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "pass"
+    },
+    {
+      "id": "e-79",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:legibility:title-a",
+      "score": 4,
+      "assessment": {
+        "location": "title-a / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "d84145bb8866fa9a31d50bd497e2d892d97a00990065b9c96272a79a116b9cc7",
+      "status": "pass"
+    },
+    {
+      "id": "e-80",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:long-title:legibility:title-b",
+      "score": 4,
+      "assessment": {
+        "location": "title-b / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:long-title:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-81",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:integrity:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "fail"
+    },
+    {
+      "id": "e-82",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:hierarchy:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "fail"
+    },
+    {
+      "id": "e-83",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:legibility:title-a",
+      "score": 1,
+      "assessment": {
+        "location": "title-a / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "d84145bb8866fa9a31d50bd497e2d892d97a00990065b9c96272a79a116b9cc7",
+      "status": "fail"
+    },
+    {
+      "id": "e-84",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "preview:density-extreme:legibility:title-b",
+      "score": 1,
+      "assessment": {
+        "location": "title-b / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "preview",
+      "evidenceRefs": [
+        "fixture://two-page/preview:density-extreme:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "fail"
+    },
+    {
+      "id": "e-85",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "pass"
+    },
+    {
+      "id": "e-86",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:hierarchy:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / normal",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "pass"
+    },
+    {
+      "id": "e-87",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:legibility:title-a",
+      "score": 4,
+      "assessment": {
+        "location": "title-a / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "d84145bb8866fa9a31d50bd497e2d892d97a00990065b9c96272a79a116b9cc7",
+      "status": "pass"
+    },
+    {
+      "id": "e-88",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:normal:legibility:title-b",
+      "score": 4,
+      "assessment": {
+        "location": "title-b / normal",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:normal:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-89",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:integrity:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "pass"
+    },
+    {
+      "id": "e-90",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:hierarchy:work",
+      "score": 5,
+      "assessment": {
+        "location": "work / long-title",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值5，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "pass"
+    },
+    {
+      "id": "e-91",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:legibility:title-a",
+      "score": 4,
+      "assessment": {
+        "location": "title-a / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "d84145bb8866fa9a31d50bd497e2d892d97a00990065b9c96272a79a116b9cc7",
+      "status": "pass"
+    },
+    {
+      "id": "e-92",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:long-title:legibility:title-b",
+      "score": 4,
+      "assessment": {
+        "location": "title-b / long-title",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值4，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:long-title:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "pass"
+    },
+    {
+      "id": "e-93",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:integrity:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的integrity结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:integrity:work"
+      ],
+      "failures": [],
+      "method": "content",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "fail"
+    },
+    {
+      "id": "e-94",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:hierarchy:work",
+      "score": 1,
+      "assessment": {
+        "location": "work / density-extreme",
+        "impact": "合成的hierarchy结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:hierarchy:work"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "9478743803eb7148b262f39c23a44ef25eb0dc69df68218ebad6d4853b24a0ff",
+      "status": "fail"
+    },
+    {
+      "id": "e-95",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:legibility:title-a",
+      "score": 1,
+      "assessment": {
+        "location": "title-a / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:legibility:title-a"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "d84145bb8866fa9a31d50bd497e2d892d97a00990065b9c96272a79a116b9cc7",
+      "status": "fail"
+    },
+    {
+      "id": "e-96",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "checkId": "final:density-extreme:legibility:title-b",
+      "score": 1,
+      "assessment": {
+        "location": "title-b / density-extreme",
+        "impact": "合成的legibility结果用于验证检查通过、失败和回归门槛，不代表真实效果",
+        "anchorReason": "直接使用测试指定分值1，验证低分也原样保留；没有模型审美判断",
+        "recommendation": "核对状态机结果并为真实评审接入渲染与观察",
+        "counterEvidence": "只有合成输入，不具有现实视觉反证；不能以这条记录推断作品质量"
+      },
+      "observation": "合成评分，仅用于验证状态流转",
+      "uncertainty": "未接入真实渲染和模型",
+      "provenance": {
+        "kind": "fixture",
+        "actor": "test-fixture",
+        "reference": "tests/fixtures/two-page.mjs"
+      },
+      "format": "design-json",
+      "evidenceRefs": [
+        "fixture://two-page/final:density-extreme:legibility:title-b"
+      ],
+      "failures": [],
+      "method": "visual",
+      "artifactDigest": "13ac4231b7205d7d47281f69ba56d3d1e4b9bd6b5ba449182a8c0f2854d23f08",
+      "subjectDigest": "8a61ba54c1c099b4488309ba559f81128273b425886e34ba404263b71332db6b",
+      "status": "fail"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "compare-ac",
+      "versionIds": [
+        "v1",
+        "v3"
+      ],
+      "reason": "比较整体方向，保留必要信息与可读性",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "signature": "bfc16f2ed884136202764880eff0aebbcf25463e14e9c354d7e6de92005db613",
+      "pairs": [
+        {
+          "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+          "beforeId": "v1",
+          "afterId": "v3",
+          "beforeQuality": {
+            "qualified": true,
+            "failedChecks": [],
+            "unverifiedChecks": [],
+            "weakestChecks": [
+              {
+                "checkId": "preview:normal:integrity:work",
+                "dimensionId": "integrity",
+                "scenarioId": "normal",
+                "targetIds": [
+                  "work"
+                ],
+                "score": 3,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.5,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:normal:hierarchy:work",
+                "dimensionId": "hierarchy",
+                "scenarioId": "normal",
+                "targetIds": [
+                  "work"
+                ],
+                "score": 3,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.5,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:normal:legibility:title-a",
+                "dimensionId": "legibility",
+                "scenarioId": "normal",
+                "targetIds": [
+                  "title-a"
+                ],
+                "score": 3,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.5,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:normal:legibility:title-b",
+                "dimensionId": "legibility",
+                "scenarioId": "normal",
+                "targetIds": [
+                  "title-b"
+                ],
+                "score": 3,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.5,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:long-title:integrity:work",
+                "dimensionId": "integrity",
+                "scenarioId": "long-title",
+                "targetIds": [
+                  "work"
+                ],
+                "score": 3,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.5,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:long-title:hierarchy:work",
+                "dimensionId": "hierarchy",
+                "scenarioId": "long-title",
+                "targetIds": [
+                  "work"
+                ],
+                "score": 3,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.5,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:long-title:legibility:title-a",
+                "dimensionId": "legibility",
+                "scenarioId": "long-title",
+                "targetIds": [
+                  "title-a"
+                ],
+                "score": 3,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.5,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:long-title:legibility:title-b",
+                "dimensionId": "legibility",
+                "scenarioId": "long-title",
+                "targetIds": [
+                  "title-b"
+                ],
+                "score": 3,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.5,
+                "status": "pass"
+              }
+            ],
+            "note": "各检查按其量表记录，最弱项用于定位；一致性和总分不代表任务适配或通过"
+          },
+          "afterQuality": {
+            "qualified": true,
+            "failedChecks": [],
+            "unverifiedChecks": [],
+            "weakestChecks": [
+              {
+                "checkId": "preview:normal:hierarchy:work",
+                "dimensionId": "hierarchy",
+                "scenarioId": "normal",
+                "targetIds": [
+                  "work"
+                ],
+                "score": 4,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.75,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:long-title:hierarchy:work",
+                "dimensionId": "hierarchy",
+                "scenarioId": "long-title",
+                "targetIds": [
+                  "work"
+                ],
+                "score": 4,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.75,
+                "status": "pass"
+              }
+            ],
+            "note": "各检查按其量表记录，最弱项用于定位；一致性和总分不代表任务适配或通过"
+          },
+          "beforeWeighted": 50,
+          "afterWeighted": 90,
+          "warning": "归一化加权值仅用于观察，不能替代逐项门槛、人的比较或证明审美改善",
+          "deltas": [
+            {
+              "checkId": "preview:normal:integrity:work",
+              "dimensionId": "integrity",
+              "scenarioId": "normal",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "promised",
+              "before": 3,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 2,
+              "outcome": "improved",
+              "beforeEvidence": "e-1",
+              "afterEvidence": "e-49"
+            },
+            {
+              "checkId": "preview:normal:hierarchy:work",
+              "dimensionId": "hierarchy",
+              "scenarioId": "normal",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "promised",
+              "before": 3,
+              "after": 4,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 1,
+              "outcome": "improved",
+              "beforeEvidence": "e-2",
+              "afterEvidence": "e-50"
+            },
+            {
+              "checkId": "preview:normal:legibility:title-a",
+              "dimensionId": "legibility",
+              "scenarioId": "normal",
+              "targetIds": [
+                "title-a"
+              ],
+              "scope": "promised",
+              "before": 3,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 2,
+              "outcome": "improved",
+              "beforeEvidence": "e-3",
+              "afterEvidence": "e-51"
+            },
+            {
+              "checkId": "preview:normal:legibility:title-b",
+              "dimensionId": "legibility",
+              "scenarioId": "normal",
+              "targetIds": [
+                "title-b"
+              ],
+              "scope": "promised",
+              "before": 3,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 2,
+              "outcome": "improved",
+              "beforeEvidence": "e-4",
+              "afterEvidence": "e-52"
+            },
+            {
+              "checkId": "preview:long-title:integrity:work",
+              "dimensionId": "integrity",
+              "scenarioId": "long-title",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "promised",
+              "before": 3,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 2,
+              "outcome": "improved",
+              "beforeEvidence": "e-5",
+              "afterEvidence": "e-53"
+            },
+            {
+              "checkId": "preview:long-title:hierarchy:work",
+              "dimensionId": "hierarchy",
+              "scenarioId": "long-title",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "promised",
+              "before": 3,
+              "after": 4,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 1,
+              "outcome": "improved",
+              "beforeEvidence": "e-6",
+              "afterEvidence": "e-54"
+            },
+            {
+              "checkId": "preview:long-title:legibility:title-a",
+              "dimensionId": "legibility",
+              "scenarioId": "long-title",
+              "targetIds": [
+                "title-a"
+              ],
+              "scope": "promised",
+              "before": 3,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 2,
+              "outcome": "improved",
+              "beforeEvidence": "e-7",
+              "afterEvidence": "e-55"
+            },
+            {
+              "checkId": "preview:long-title:legibility:title-b",
+              "dimensionId": "legibility",
+              "scenarioId": "long-title",
+              "targetIds": [
+                "title-b"
+              ],
+              "scope": "promised",
+              "before": 3,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 2,
+              "outcome": "improved",
+              "beforeEvidence": "e-8",
+              "afterEvidence": "e-56"
+            },
+            {
+              "checkId": "preview:density-extreme:integrity:work",
+              "dimensionId": "integrity",
+              "scenarioId": "density-extreme",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "probe",
+              "before": 1,
+              "after": 1,
+              "beforeStatus": "fail",
+              "afterStatus": "fail",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-9",
+              "afterEvidence": "e-57"
+            },
+            {
+              "checkId": "preview:density-extreme:hierarchy:work",
+              "dimensionId": "hierarchy",
+              "scenarioId": "density-extreme",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "probe",
+              "before": 1,
+              "after": 1,
+              "beforeStatus": "fail",
+              "afterStatus": "fail",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-10",
+              "afterEvidence": "e-58"
+            },
+            {
+              "checkId": "preview:density-extreme:legibility:title-a",
+              "dimensionId": "legibility",
+              "scenarioId": "density-extreme",
+              "targetIds": [
+                "title-a"
+              ],
+              "scope": "probe",
+              "before": 1,
+              "after": 1,
+              "beforeStatus": "fail",
+              "afterStatus": "fail",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-11",
+              "afterEvidence": "e-59"
+            },
+            {
+              "checkId": "preview:density-extreme:legibility:title-b",
+              "dimensionId": "legibility",
+              "scenarioId": "density-extreme",
+              "targetIds": [
+                "title-b"
+              ],
+              "scope": "probe",
+              "before": 1,
+              "after": 1,
+              "beforeStatus": "fail",
+              "afterStatus": "fail",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-12",
+              "afterEvidence": "e-60"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare-cd",
+      "versionIds": [
+        "v3",
+        "v5"
+      ],
+      "reason": "局部优化后再次比较整体和长标题边界",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "signature": "0361ba7ff59160f5fbd21b8dacfbdc0c6be363688de04e0828f6cce522bc433e",
+      "pairs": [
+        {
+          "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+          "beforeId": "v3",
+          "afterId": "v5",
+          "beforeQuality": {
+            "qualified": true,
+            "failedChecks": [],
+            "unverifiedChecks": [],
+            "weakestChecks": [
+              {
+                "checkId": "preview:normal:hierarchy:work",
+                "dimensionId": "hierarchy",
+                "scenarioId": "normal",
+                "targetIds": [
+                  "work"
+                ],
+                "score": 4,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.75,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:long-title:hierarchy:work",
+                "dimensionId": "hierarchy",
+                "scenarioId": "long-title",
+                "targetIds": [
+                  "work"
+                ],
+                "score": 4,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.75,
+                "status": "pass"
+              }
+            ],
+            "note": "各检查按其量表记录，最弱项用于定位；一致性和总分不代表任务适配或通过"
+          },
+          "afterQuality": {
+            "qualified": true,
+            "failedChecks": [],
+            "unverifiedChecks": [],
+            "weakestChecks": [
+              {
+                "checkId": "preview:normal:legibility:title-a",
+                "dimensionId": "legibility",
+                "scenarioId": "normal",
+                "targetIds": [
+                  "title-a"
+                ],
+                "score": 4,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.75,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:normal:legibility:title-b",
+                "dimensionId": "legibility",
+                "scenarioId": "normal",
+                "targetIds": [
+                  "title-b"
+                ],
+                "score": 4,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.75,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:long-title:legibility:title-a",
+                "dimensionId": "legibility",
+                "scenarioId": "long-title",
+                "targetIds": [
+                  "title-a"
+                ],
+                "score": 4,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.75,
+                "status": "pass"
+              },
+              {
+                "checkId": "preview:long-title:legibility:title-b",
+                "dimensionId": "legibility",
+                "scenarioId": "long-title",
+                "targetIds": [
+                  "title-b"
+                ],
+                "score": 4,
+                "min": 1,
+                "max": 5,
+                "normalized": 0.75,
+                "status": "pass"
+              }
+            ],
+            "note": "各检查按其量表记录，最弱项用于定位；一致性和总分不代表任务适配或通过"
+          },
+          "beforeWeighted": 90,
+          "afterWeighted": 92.5,
+          "warning": "归一化加权值仅用于观察，不能替代逐项门槛、人的比较或证明审美改善",
+          "deltas": [
+            {
+              "checkId": "preview:normal:integrity:work",
+              "dimensionId": "integrity",
+              "scenarioId": "normal",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "promised",
+              "before": 5,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-49",
+              "afterEvidence": "e-73"
+            },
+            {
+              "checkId": "preview:normal:hierarchy:work",
+              "dimensionId": "hierarchy",
+              "scenarioId": "normal",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "promised",
+              "before": 4,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 1,
+              "outcome": "improved",
+              "beforeEvidence": "e-50",
+              "afterEvidence": "e-74"
+            },
+            {
+              "checkId": "preview:normal:legibility:title-a",
+              "dimensionId": "legibility",
+              "scenarioId": "normal",
+              "targetIds": [
+                "title-a"
+              ],
+              "scope": "promised",
+              "before": 5,
+              "after": 4,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": -1,
+              "outcome": "regressed",
+              "beforeEvidence": "e-51",
+              "afterEvidence": "e-75"
+            },
+            {
+              "checkId": "preview:normal:legibility:title-b",
+              "dimensionId": "legibility",
+              "scenarioId": "normal",
+              "targetIds": [
+                "title-b"
+              ],
+              "scope": "promised",
+              "before": 5,
+              "after": 4,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": -1,
+              "outcome": "regressed",
+              "beforeEvidence": "e-52",
+              "afterEvidence": "e-76"
+            },
+            {
+              "checkId": "preview:long-title:integrity:work",
+              "dimensionId": "integrity",
+              "scenarioId": "long-title",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "promised",
+              "before": 5,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-53",
+              "afterEvidence": "e-77"
+            },
+            {
+              "checkId": "preview:long-title:hierarchy:work",
+              "dimensionId": "hierarchy",
+              "scenarioId": "long-title",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "promised",
+              "before": 4,
+              "after": 5,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": 1,
+              "outcome": "improved",
+              "beforeEvidence": "e-54",
+              "afterEvidence": "e-78"
+            },
+            {
+              "checkId": "preview:long-title:legibility:title-a",
+              "dimensionId": "legibility",
+              "scenarioId": "long-title",
+              "targetIds": [
+                "title-a"
+              ],
+              "scope": "promised",
+              "before": 5,
+              "after": 4,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": -1,
+              "outcome": "regressed",
+              "beforeEvidence": "e-55",
+              "afterEvidence": "e-79"
+            },
+            {
+              "checkId": "preview:long-title:legibility:title-b",
+              "dimensionId": "legibility",
+              "scenarioId": "long-title",
+              "targetIds": [
+                "title-b"
+              ],
+              "scope": "promised",
+              "before": 5,
+              "after": 4,
+              "beforeStatus": "pass",
+              "afterStatus": "pass",
+              "delta": -1,
+              "outcome": "regressed",
+              "beforeEvidence": "e-56",
+              "afterEvidence": "e-80"
+            },
+            {
+              "checkId": "preview:density-extreme:integrity:work",
+              "dimensionId": "integrity",
+              "scenarioId": "density-extreme",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "probe",
+              "before": 1,
+              "after": 1,
+              "beforeStatus": "fail",
+              "afterStatus": "fail",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-57",
+              "afterEvidence": "e-81"
+            },
+            {
+              "checkId": "preview:density-extreme:hierarchy:work",
+              "dimensionId": "hierarchy",
+              "scenarioId": "density-extreme",
+              "targetIds": [
+                "work"
+              ],
+              "scope": "probe",
+              "before": 1,
+              "after": 1,
+              "beforeStatus": "fail",
+              "afterStatus": "fail",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-58",
+              "afterEvidence": "e-82"
+            },
+            {
+              "checkId": "preview:density-extreme:legibility:title-a",
+              "dimensionId": "legibility",
+              "scenarioId": "density-extreme",
+              "targetIds": [
+                "title-a"
+              ],
+              "scope": "probe",
+              "before": 1,
+              "after": 1,
+              "beforeStatus": "fail",
+              "afterStatus": "fail",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-59",
+              "afterEvidence": "e-83"
+            },
+            {
+              "checkId": "preview:density-extreme:legibility:title-b",
+              "dimensionId": "legibility",
+              "scenarioId": "density-extreme",
+              "targetIds": [
+                "title-b"
+              ],
+              "scope": "probe",
+              "before": 1,
+              "after": 1,
+              "beforeStatus": "fail",
+              "afterStatus": "fail",
+              "delta": 0,
+              "outcome": "retained",
+              "beforeEvidence": "e-60",
+              "afterEvidence": "e-84"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feedback": [
+    {
+      "id": "pick-c",
+      "comparisonId": "compare-ac",
+      "actor": "human",
+      "provenance": "fixture",
+      "kind": "selection",
+      "raw": "模拟反馈：选择 C 的整体方向",
+      "selectedVersionId": "v3",
+      "ranking": [
+        [
+          "v3"
+        ],
+        [
+          "v1"
+        ]
+      ],
+      "versionId": "v3",
+      "comparisonSignature": "bfc16f2ed884136202764880eff0aebbcf25463e14e9c354d7e6de92005db613",
+      "status": "recorded"
+    },
+    {
+      "id": "circle-body",
+      "comparisonId": "compare-ac",
+      "actor": "human",
+      "provenance": "fixture",
+      "kind": "request",
+      "raw": "模拟圈画：正文太挤，保留我接下来调小的标题",
+      "annotations": [
+        {
+          "versionId": "v3",
+          "objectIds": [
+            "body-a"
+          ],
+          "canvas": {
+            "width": 960,
+            "height": 540
+          },
+          "points": [
+            [
+              30,
+              130
+            ],
+            [
+              420,
+              300
+            ],
+            [
+              30,
+              130
+            ]
+          ]
+        }
+      ],
+      "versionId": "v3",
+      "comparisonSignature": "bfc16f2ed884136202764880eff0aebbcf25463e14e9c354d7e6de92005db613",
+      "status": "resolved",
+      "resolution": {
+        "changeId": "change-4",
+        "reason": "夹具评分已重跑；真实画面仍未评估",
+        "versionId": "v5",
+        "subjectDigest": "f4c4cb50f9bd84ceb715a805d32706add96ec71f1eeaa037dbd7cc58a82a84ba"
+      }
+    },
+    {
+      "id": "pick-d",
+      "comparisonId": "compare-cd",
+      "actor": "human",
+      "provenance": "fixture",
+      "kind": "selection",
+      "raw": "模拟反馈：选择 D，关键取舍已讨论",
+      "selectedVersionId": "v5",
+      "versionId": "v5",
+      "comparisonSignature": "0361ba7ff59160f5fbd21b8dacfbdc0c6be363688de04e0828f6cce522bc433e",
+      "status": "recorded"
+    }
+  ],
+  "convergence": [
+    {
+      "id": "converge-d",
+      "comparisonId": "compare-cd",
+      "feedbackIds": [
+        "pick-d"
+      ],
+      "selectedVersionId": "v5",
+      "reason": "仅验证流程：比较、圈画处理、复评和再次选择已记录",
+      "versionId": "v5",
+      "planDigest": "d2faaa2e2fce1eaaafedabf3749bba1e916c9bf0f793a4a4ad06ee51b905a3d2",
+      "comparisonSignature": "0361ba7ff59160f5fbd21b8dacfbdc0c6be363688de04e0828f6cce522bc433e",
+      "feedbackSignature": "0da72fe5a6d9570b509723c0d058d5dded57960ca728692e54af1ff3712e209a",
+      "feedbackLedgerSignature": "93a20c3171f4e87bf825400d040793eab9bf88da8715d9caa59ab086bddfcf40"
+    }
+  ]
+}

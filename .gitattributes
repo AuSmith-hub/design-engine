@@ -1,0 +1,2 @@
+# Preserve byte-for-byte historical snapshots and their recorded hashes.
+docs/archive/** -text
