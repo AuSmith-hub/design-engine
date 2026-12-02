@@ -4,7 +4,6 @@ import { mkdtemp, rm, readFile, writeFile, readdir, symlink } from 'node:fs/prom
 import { tmpdir } from 'node:os';
 import { join, resolve, relative, isAbsolute } from 'node:path';
 import { createRecord, readRecord, listRecords, dispatch, exportRecord } from '../runtime/runs.mjs';
-import { saveView, readView } from '../runtime/views.mjs';
 import { fixture, change, observation } from './fixtures/two-page.mjs';
 
 async function project(t) {
@@ -97,24 +96,6 @@ test('checkpoint completion cannot bypass engine evidence or initialize it twice
   await assert.rejects(send(dir, 'homepage', 4, 'reset', { type: 'initialize-engine', input: fixture() }), /ENGINE_ALREADY_INITIALIZED/);
   await assert.rejects(send(dir, 'homepage', 4, 'overwrite', { type: 'replace-state', engine: { delivery: true } }), /UNKNOWN_COMMAND/);
   assert.equal((await readRecord(dir, 'homepage')).snapshot.revision, 4);
-});
-
-test('per-chat hiding and reopening never changes the design record', async t => {
-  const dir = await project(t);
-  await createRecord(dir, description());
-  const view = { runId: 'homepage', visible: true, bounds: { x: 10, y: 20, width: 520, height: 360 }, zoom: 1, selectedNode: null };
-  await saveView(dir, 'conversation-a', view);
-  await saveView(dir, 'conversation-b', { ...view, zoom: 0.75 });
-  await saveView(dir, 'conversation-a', { ...view, visible: false });
-  assert.equal((await readView(dir, 'conversation-a')).visible, false);
-  assert.equal((await readView(dir, 'conversation-b')).visible, true);
-  assert.equal((await readView(dir, 'conversation-b')).zoom, 0.75);
-  await saveView(dir, 'conversation-a', view);
-  assert.equal((await readView(dir, 'conversation-a')).visible, true);
-  assert.equal((await readRecord(dir, 'homepage')).snapshot.revision, 1);
-  assert.equal(await readView(dir, 'conversation-new'), null);
-  await assert.rejects(saveView(dir, 'conversation-a', { ...view, zoom: -1 }), /INVALID_VIEW/);
-  assert.equal((await readView(dir, 'conversation-a')).zoom, 1);
 });
 
 test('unsafe record names and linked storage cannot escape the project', async t => {

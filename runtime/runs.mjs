@@ -1,3 +1,5 @@
+import { workflowTypes, applyWorkflow } from './workflow.mjs';
+import { describeResource } from './resources.mjs';
 import { readdir } from 'node:fs/promises';
 import { createRun } from '../orchestration/state.mjs';
 import { applyChange, undoChange, releaseProtection } from '../orchestration/changes.mjs';
@@ -33,6 +35,8 @@ function apply(snapshot, event) {
       snapshot.activity = { stage: command.stage, status: command.status, summary: command.summary,
         recordedAt: event.recordedAt, source: 'caller-report' };
       snapshot.brief.nextStep = command.nextStep;
+    } else if (workflowTypes.has(command.type)) {
+      snapshot = applyWorkflow(snapshot, command, event);
     } else if (command.type === 'initialize-engine') {
       requireThat(snapshot.engine === null, 'ENGINE_ALREADY_INITIALIZED');
       requireThat(command.input?.task?.medium === snapshot.medium, 'MEDIUM_MISMATCH');
@@ -91,6 +95,7 @@ export async function dispatch(project, identity, request) {
     expectedRevision: request.expectedRevision, requestId: request.requestId,
     recordedAt: new Date().toISOString(), command: structuredClone(request.command),
     previousHash: record.events.at(-1)?.hash ?? null };
+  if (request.command.type === 'resource.attach') body.resource = await describeResource(project, request.command.input?.path);
   jsonValue(body);
   const event = { ...body, hash: digest(body) };
   // Validate with the real reducers before touching persistent storage.

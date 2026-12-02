@@ -1,6 +1,6 @@
 # 工程内设计记录与接续
 
-更新：2026-12-02。状态：文件接口和本地 CLI 已实现；入口 skill 安装、MCP 连接和 Codex 浮窗尚未实现。这个接口保存过程数据，不执行模型，也不代表真实视觉适配器已经接入。
+更新：2026-12-02。状态：文件接口、CLI 与入口 skill 安装已实现；进度可视化已按用户最新要求移除。这个接口保存过程数据，不执行模型，也不代表真实视觉适配器已经接入。
 
 ## 使用方式
 
@@ -56,7 +56,7 @@ journal 中的已发布命令是权威记录。每条包含 schemaVersion、runI
 
 写入先完成同目录临时文件并同步，再以硬链接独占发布序号文件。两个进程修改同一 revision 时只有一个能发布；同一请求的并发重试返回已有提交。不依赖常驻服务或可遗留的进程锁。未发布的点号临时文件不影响接续；本批不自动删除它们。要求文件系统支持原子硬链接，不支持时报告 ATOMIC_PUBLISH_UNAVAILABLE，不改用可能覆盖其他写入的方式。此实现验证进程中断与并发可见性，不承诺所有文件系统上的断电持久性。
 
-snapshot.json/events.jsonl 是同一读取版本的可再生成导出，不是状态写入入口。export 两个文件分别原子替换，读者不能假设它们同时更新；并发导出也可能最后留下较旧版本。浮窗必须使用 status/readRecord，不能通过直接读取这两个导出文件来取得权威状态。revision 标明导出对应版本。
+snapshot.json/events.jsonl 是同一读取版本的可再生成导出，不是状态写入入口。export 两个文件分别原子替换，读者不能假设它们同时更新；并发导出也可能最后留下较旧版本。会话与调用方必须使用 status/readRecord，不能通过直接读取这两个导出文件来取得权威状态。revision 标明导出对应版本。
 
 目录名限制为小写字母、数字、下划线和短横线，最多 64 字符，拒绝 Windows 设备名。项目存储路径拒绝符号链接或目录联接；所选工程本身先解析真实路径。保护面向可信本机工程中的误操作，不构成多租户文件沙箱。摘要只检查完整性，不是签名；有本地写权限的人可以修改记录。
 
@@ -77,35 +77,16 @@ checkpoint 的状态为 running、waiting、blocked 或 done，source 固定为 
 
 snapshot.delivery 来自原有 deliveryGate，与 checkpoint 分开。即使 checkpoint 写 done，缺证据、未比较、未收敛以及 fixture 证据仍会阻挡正式交付。持久化没有扩大真实设计能力或为人工 Markdown 证据提供伪装入口。
 
-## 会话视图偏好
-
-~~~text
-node tools/design-engine.mjs view-save --project <PROJECT> --conversation <CHAT> --file <VIEW>
-node tools/design-engine.mjs view-read --project <PROJECT> --conversation <CHAT>
-~~~
-
-VIEW 示例：
-
-~~~json
-{
-  "runId": "homepage-redesign",
-  "visible": false,
-  "bounds": {"x": 20, "y": 40, "width": 560, "height": 380},
-  "zoom": 1,
-  "selectedNode": null
-}
-~~~
-
-每个会话单独原子保存，避免会话间互相覆盖。同一会话的视图更新采用最后写入生效；它不承担工作流并发控制。关闭和重开仅更新 visible，不改变设计工作 revision，不启动或取消执行。无记录时返回 null；损坏数据报错，不能悄悄还原默认值。当前命令只保存偏好，不会打开真正的宿主浮窗。
-
 ## 接口与范围
 
-模块入口：runtime/runs.mjs 提供 createRecord、readRecord、listRecords、dispatch、exportRecord；runtime/views.mjs 提供 readView、saveView。CLI 是这些接口的本地 JSON 入口，后续宿主适配可以使用同一契约。没有启动 HTTP 服务、改变全局 Codex 配置或自动安装 skill。
+模块入口：runtime/runs.mjs 提供 createRecord、readRecord、listRecords、dispatch、exportRecord；runtime/workflow.mjs 管理步骤与任务反馈，runtime/resources.mjs 核对资源引用。CLI 是这些接口的本地 JSON 入口；显式 init 在选定项目安装 skill 和引擎配置，不注册宿主服务。
 
-完整引擎状态目前通过重放全部命令恢复，适用于第一阶段的小规模记录；日志压缩、长期大项目性能、多机同步与 schema 迁移尚未实现。当前上层 init/open/update/uninit 命令也尚未实现。
+完整引擎状态目前通过重放全部命令恢复，适用于第一阶段的小规模记录；日志压缩、长期大项目性能、多机同步与 schema 迁移尚未实现。上层 init/update/uninit/doctor 用法见 [安装说明](getting-started.md)。
 
-运行记录与视图偏好默认不进入本仓库 Git。需要共享时由项目决定如何保存工程文件；切换机器要一起带上权威 journal 及实际引用的产物和证据。仅复制 snapshot 导出不能恢复可写记录。
+运行记录与本机安装指针默认不进入本仓库 Git。需要共享时由项目决定如何保存工程文件；切换机器要一起带上权威 journal 及实际引用的产物和证据。仅复制 snapshot 导出不能恢复可写记录。
 
-## 本批验证
+## 验证范围
 
-2026-12-02：65 项测试通过，含 14 项新增持久化和 CLI 测试；24 个模块通过语法检查。原合成实验仍产生 5 个版本、96 条证据，并由 FIXTURE_EVIDENCE / FIXTURE_FEEDBACK 阻挡正式交付。测试还覆盖未发布临时文件、损坏日志、重复请求、多个进程竞争同一 revision、路径越界和会话偏好独立保存。工程所在 D 盘另行验证创建与恢复成功。
+持久化测试覆盖未发布临时文件、损坏日志、重复请求、多个进程竞争同一 revision 和路径越界。0.2.0 另外验证项目安装隔离、托管文件冲突、卸载后记录保留、步骤重试、资源摘要与失效原因、反馈恢复。原合成实验仍由 FIXTURE_EVIDENCE / FIXTURE_FEEDBACK 阻挡正式交付。
+
+旧版 local/views 文件不再读取或维护；现有设计 journal 保留并兼容。新增命令见 [工作命令](workflow-commands.md)。

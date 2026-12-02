@@ -70,13 +70,8 @@ test('CLI unknown and missing options fail without creating records', async t =>
   assert.deepEqual(await readdir(directory), []);
 });
 
-test('CLI view state restores in another process while work revision is unchanged', async t => {
-  const directory = await project(t);
-  await create(directory);
-  const view = { runId: 'homepage', visible: false, bounds: { x: 20, y: 40, width: 560, height: 380 }, zoom: 1.25, selectedNode: 'discovery' };
-  const file = await input(directory, 'view', view);
-  await call(directory, 'view-save', '--conversation', 'chat-one', '--file', file);
-  assert.deepEqual(await call(directory, 'view-read', '--conversation', 'chat-one'), view);
-  assert.equal(await call(directory, 'view-read', '--conversation', 'chat-two'), null);
-  assert.equal((await call(directory, 'status', '--run', 'homepage')).revision, 1);
+test('removed visual and host commands fail without changing project files',async t=>{
+ const directory=await project(t);
+ for(const action of ['open','mcp','view-read','view-save'])await assert.rejects(call(directory,action),error=>error.code===1&&/UNKNOWN_COMMAND/.test(error.stderr));
+ assert.deepEqual(await readdir(directory),[]);
 });

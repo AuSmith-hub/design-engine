@@ -11,3 +11,5 @@
 ## 可运行工具
 
 run-experiment.mjs 执行合成流程实验并输出报告；check-syntax.mjs 核验本子工程 JavaScript 语法。运行 npm run experiment / npm run check。真实渲染、视觉模型与文件导出工具尚未接入。
+
+Design Engine CLI 位于 design-engine.mjs，提供项目 init/update/uninit/doctor、工作 create/command/status/list/export、skills/context 和资源摘要核对 resource。详见 [安装与使用](../docs/getting-started.md)。package-smoke.mjs 验证真实分发包的独立安装与接续。

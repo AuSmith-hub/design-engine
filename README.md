@@ -4,7 +4,7 @@
 
 ## 产品形态与当前发布范围
 
-本仓库保存 design-engine 的流程内核、提示词、评估规则、测试和文档。已确认采用项目级 skill＋初始化命令、工程文件持久化与按会话开关的节点浮窗，专业审美技能按需提供支持；见 [产品形态](docs/product-form.md)。现已实现文件记录、跨进程恢复和本地 JSON CLI，使用方式见 [持久化接口](docs/persistence.md)。当前仍没有项目 init 安装器、可安装的入口 skill 或持久浮窗；宿主验证情况见 [能力检查记录](docs/host-capability-check.md)。
+本仓库保存 design-engine 的流程内核、提示词、评估规则、测试和文档。0.2.0 采用项目级 skill＋命令行初始化＋工程文件记录，支持专业技能发现、阶段上下文、步骤与反馈的持久化。根据用户最新决定，本轮移除浮窗和其他进度可视化，进展通过会话中的简短文字说明。使用方式见 [安装与使用](docs/getting-started.md)、[产品形态](docs/product-form.md)、[持久化接口](docs/persistence.md) 与 [工作命令](docs/workflow-commands.md)。
 
 仓库保留上游初始 Apache-2.0 许可证。TaskOS 产品审计的原始数据库、截图、日志、二进制及本机记录不随此仓库发布；artifacts/evaluation-loop-fixture 是明确标记的合成流程示例。
 
@@ -28,12 +28,14 @@
 
 ## 运行
 
-在本目录使用 Node.js 24 或更高版本；本次实际验证版本为 24.21.0。不需要安装第三方包。
+在本目录使用 Node.js 24 或更高版本；本次实际验证版本为 24.21.0。先运行 npm ci 安装锁定依赖。
 
 ~~~powershell
+npm ci
 npm test
 npm run check
 npm run experiment
+npm run test:package
 node tools/design-engine.mjs help
 ~~~
 
@@ -55,7 +57,7 @@ node tools/design-engine.mjs help
 | prompts/ | 分阶段提示词、任务片段、示例和加载说明 |
 | skills/ | 本项目的 skill 与适配说明 |
 | tools/ | 内容解析、生成、渲染、测量和验证工具 |
-| runtime/ | 工程内记录、引擎命令重放、会话视图偏好 |
+| runtime/ | 项目安装、专业技能发现、工程记录与引擎命令重放 |
 | orchestration/ | 对话状态、上下文编译、流程调度、修改循环与交付控制 |
 | evaluation/ | 按任务组织的标准、评分锚点、门槛、校准材料与验收规则 |
 | knowledge/ | 规范来源、适用范围、版本和视觉参考资料 |

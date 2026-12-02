@@ -20,3 +20,6 @@ preferences/local/
 # Design work and local conversation preferences
 .design-engine/runs/
 .design-engine/local/
+
+# Local package smoke-test output
+*.tgz

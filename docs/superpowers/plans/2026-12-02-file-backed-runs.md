@@ -1,5 +1,8 @@
 # 工程内设计记录 Implementation Plan
 
+> 历史实施记录：其中的会话视图与宿主验证部分已按用户后续 R24 决定移除，不能作为当前任务要求。现行范围见 [项目级 Skill 分发计划](2026-12-02-project-skill-delivery.md)。
+
+
 > **For agentic workers:** 使用 superpowers:executing-plans，在当前会话顺序实现。已有用户批准产品形态，不重复请求批准，不使用并行子代理。
 
 **Goal:** 保存可跨会话恢复的设计工作、现有内核命令和会话视图偏好，为浮窗提供真实数据。

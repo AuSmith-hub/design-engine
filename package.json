@@ -1,15 +1,48 @@
 {
   "name": "design-engine",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "check": "node tools/check-syntax.mjs",
     "experiment": "node tools/run-experiment.mjs",
-    "design-engine": "node tools/design-engine.mjs"
+    "design-engine": "node tools/design-engine.mjs",
+    "test:package": "node tools/package-smoke.mjs"
   },
   "engines": {
     "node": ">=24"
-  }
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "prettier": "3.7.4"
+  },
+  "bin": {
+    "design-engine": "tools/design-engine.mjs"
+  },
+  "files": [
+    "AGENTS.md",
+    "REVIEW.md",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "runtime",
+    "orchestration",
+    "contracts",
+    "evaluation",
+    "prompts",
+    "templates",
+    "skills",
+    "docs",
+    "knowledge",
+    "preferences",
+    "tools/design-engine.mjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/AuSmith-hub/design-engine.git"
+  },
+  "license": "Apache-2.0"
 }
