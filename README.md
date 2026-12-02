@@ -4,7 +4,7 @@
 
 ## 产品形态与当前发布范围
 
-本仓库保存 design-engine 的流程内核、提示词、评估规则、测试和文档。用户倾向项目级 skill＋初始化命令，并要求专业审美技能支持与可跨会话恢复的节点浮窗；具体建议和宿主能力限制见 [产品形态](docs/product-form.md)。这些交付能力尚未实现，当前没有可执行的 init 命令、可安装的入口 skill 或持久浮窗。
+本仓库保存 design-engine 的流程内核、提示词、评估规则、测试和文档。已确认采用项目级 skill＋初始化命令、工程文件持久化与按会话开关的节点浮窗，专业审美技能按需提供支持；见 [产品形态](docs/product-form.md)。现已实现文件记录、跨进程恢复和本地 JSON CLI，使用方式见 [持久化接口](docs/persistence.md)。当前仍没有项目 init 安装器、可安装的入口 skill 或持久浮窗；宿主验证情况见 [能力检查记录](docs/host-capability-check.md)。
 
 仓库保留上游初始 Apache-2.0 许可证。TaskOS 产品审计的原始数据库、截图、日志、二进制及本机记录不随此仓库发布；artifacts/evaluation-loop-fixture 是明确标记的合成流程示例。
 
@@ -34,6 +34,7 @@
 npm test
 npm run check
 npm run experiment
+node tools/design-engine.mjs help
 ~~~
 
 实验输出到 [流程实验报告](artifacts/evaluation-loop-fixture/report.md)，并保存完整作品、修改、圈画、比较与证据 JSON。报告预期 formalDeliveryAllowed=false，原因应包括 FIXTURE_EVIDENCE 和 FIXTURE_FEEDBACK；这表示合成结果被正确挡在正式交付之外。
@@ -54,6 +55,7 @@ npm run experiment
 | prompts/ | 分阶段提示词、任务片段、示例和加载说明 |
 | skills/ | 本项目的 skill 与适配说明 |
 | tools/ | 内容解析、生成、渲染、测量和验证工具 |
+| runtime/ | 工程内记录、引擎命令重放、会话视图偏好 |
 | orchestration/ | 对话状态、上下文编译、流程调度、修改循环与交付控制 |
 | evaluation/ | 按任务组织的标准、评分锚点、门槛、校准材料与验收规则 |
 | knowledge/ | 规范来源、适用范围、版本和视觉参考资料 |

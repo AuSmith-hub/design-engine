@@ -16,3 +16,7 @@ artifacts/*
 !artifacts/README.md
 !artifacts/evaluation-loop-fixture/
 preferences/local/
+
+# Design work and local conversation preferences
+.design-engine/runs/
+.design-engine/local/
